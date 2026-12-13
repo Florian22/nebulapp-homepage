@@ -94,6 +94,7 @@
                         <li><a href="#feature-change-ownership">Change Ownership</a></li>
                         <li><a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a></li>
                         <li><a href="#feature-favorites-search">Manage Favorites &amp; Advanced Searching</a></li>
+                        <li><a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a></li>
                     </ul>
                 </li>
                 <li><a href="#languages">Languages</a></li>
@@ -116,7 +117,7 @@
 
             <section id="overview" class="doc-section">
                 <h2>Overview</h2>
-                <p><strong>Advanced Filter Manager</strong> is a Jira Cloud app for managing saved filters in one place. Jira's built-in filter list works fine for a handful of filters. It gets painful when you have hundreds of them across teams and projects. This app gives you one list to organize, search, share, tag, and clean up your filters.</p>
+                <p><strong>Advanced Filter Manager</strong> is a Jira Cloud app for managing saved filters in one place. Jira's built-in filter list works fine for a handful of filters. It gets painful when you have hundreds of them across teams and projects. This app gives you one list to organize, search, share, tag, and clean up your filters. Jira admins see every filter on the site, including filters private to other users.</p>
                 <figure>
                     <img src="../assets/filtering.png" alt="Jira Advanced Filter Manager dashboard showing the filter list, search bar, and tags">
                     <figcaption>The filter list, with search, tags, and the bulk actions menu.</figcaption>
@@ -216,7 +217,7 @@
                     <li><strong>Preflight checks:</strong> before a bulk update, the app flags filters that may fail. That includes filters shared with your whole organization and filters that point to spaces or roles that no longer exist. Review those filters and remove them from the batch if needed.</li>
                 </ul>
                 <div class="callout">
-                    <p>Sharing changes run as bulk operations. They follow Jira permissions: you can only update sharing on filters you can edit.</p>
+                    <p>Sharing changes run as bulk operations. They follow Jira permissions: you can only update sharing on filters you can edit. Jira admins can edit any filter they see, but sharing changes still apply only to filters they own. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
                 </div>
                 <figure>
                     <img src="../assets/bulk-permission-select.png" alt="Bulk permissions modal to configure Jira filter sharing with Groups, Roles, or Users">
@@ -230,6 +231,7 @@
                 <p>Filters owned by people who left quickly become invisible maintenance debt. The <strong>Owner status</strong> filter surfaces them for you:</p>
                 <ul>
                     <li><strong>Any inactive owner:</strong> filters whose owner's account has been deactivated.</li>
+                    <li><strong>Deleted owner:</strong> filters whose owner account has been deleted. <span class="doc-tag">New in 3.2.0</span> This is most useful for Jira admins, who can see every filter on the site. Other users only see filters they can already reach, so this usually returns nothing for them.</li>
                 </ul>
                 <p>Combine this with a name or tag search, then transfer ownership in bulk so those filters keep working for the team.</p>
                 <p>When you find a filter owned by an inactive user, open the <a href="#filter-details-panel">Filter Details Panel</a> to check its JQL and sharing before you decide whether to transfer it.</p>
@@ -245,6 +247,14 @@
                     <li><strong>Advanced search:</strong> find filters by name, owner, or tags.</li>
                     <li><strong>Faster tag and owner searches:</strong> <span class="doc-tag">New in 3.0.0</span> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>
                 </ul>
+
+                <h3 id="feature-admin-site-wide">8. Site-wide Filter Management for Jira Admins</h3>
+                <p><span class="doc-tag">New in 3.2.0</span> If you hold the <strong>Administer Jira</strong> permission, the app shows you every filter on the site, including filters that are private to other users. There is nothing to set up, and no way to opt out. This mirrors Jira's own filter list, which also shows administrators every filter on the site.</p>
+                <p>As an admin, you can use the same bulk actions on any filter you see: change owner, delete, and tag. Your selection stays across pages, with a count ("3 filters selected") and a <strong>Clear selection</strong> button to start over.</p>
+                <p>Filters you can only see because you are an admin carry a <strong>Private</strong> marker next to the filter name. Hovering it shows: "This filter is private to another user. You can see it because you have Jira admin access."</p>
+                <p>Sharing is the one exception. Sharing changes apply only to filters you own, because Jira does not allow sharing changes on someone else's filter. When you run a bulk sharing change, filters you do not own are left out and the app warns you how many were excluded.</p>
+                <p>Admin access also makes the <strong>Deleted owner</strong> filter useful: it finds filters whose owner account has been deleted, so you can transfer or delete them. See <a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a>.</p>
+                <p><strong>Security.</strong> The app does not decide who is an admin in the browser. The server checks the Administer Jira permission, and if that check fails or the permission is missing, the list narrows to the filters you can normally access. No new permissions are requested: the app uses the scopes it already has, and all changes still run as you, the signed-in user.</p>
             </section>
 
             <section id="languages" class="doc-section">
@@ -300,7 +310,7 @@
                 <ul>
                     <li>
                         <strong>Filter Permissions:</strong>
-                        You only see filters you can access in Jira. Filters you can view but not edit still show in the list, but you can't select them for bulk changes. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>.
+                        You only see filters you can access in Jira. Filters you can view but not edit still show in the list, but you can't select them for bulk changes. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>. Jira admins are the exception: they see every filter on the site, including filters private to other users, and can select them for bulk changes. Sharing changes stay owner-only, even for admins.
                     </li>
                     <li>
                         <strong>Boards in the Details Panel:</strong>

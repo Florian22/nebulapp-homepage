@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Advanced Filter Manager for Jira Cloud | Documentation | Nebulapp</title>
-    <meta name="description" content="Documentation for Advanced Filter Manager: inspect filter details, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
+    <meta name="description" content="Documentation for Advanced Filter Manager: inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
     <link rel="canonical" href="https://nebulapp.ca/docs/advanced-filter-manager.html">
     <meta property="og:title" content="Advanced Filter Manager for Jira Cloud | Documentation">
-    <meta property="og:description" content="Inspect filter details, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
+    <meta property="og:description" content="Inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/advanced-filter-manager.html">
     <meta property="og:image" content="https://nebulapp.ca/assets/advanced-filter-logo.png">
@@ -15,7 +15,7 @@
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Advanced Filter Manager for Jira Cloud | Documentation">
-    <meta name="twitter:description" content="Inspect filter details, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
+    <meta name="twitter:description" content="Inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/advanced-filter-logo.png">
     <!-- Note: CSS path uses ../ -->
     <link rel="icon" type="image/png" href="../assets/icon-logo.png">
@@ -36,7 +36,7 @@
         "name": "Advanced Filter Manager for Jira Cloud",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "description": "Inspect filter details, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.",
+        "description": "Inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, and manage favourites across Jira Cloud. Available in 10 languages.",
         "url": "https://nebulapp.ca/docs/advanced-filter-manager.html",
         "image": "https://nebulapp.ca/assets/advanced-filter-logo.png",
         "author": {
@@ -95,6 +95,7 @@
                         <li><a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a></li>
                         <li><a href="#feature-favorites-search">Manage Favorites &amp; Advanced Searching</a></li>
                         <li><a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a></li>
+                        <li><a href="#feature-from-dashboards">Find Filters From Dashboards</a></li>
                     </ul>
                 </li>
                 <li><a href="#languages">Languages</a></li>
@@ -119,7 +120,7 @@
                 <h2>Overview</h2>
                 <p><strong>Advanced Filter Manager</strong> is a Jira Cloud app for managing saved filters in one place. Jira's built-in filter list works fine for a handful of filters. It gets painful when you have hundreds of them across teams and projects. This app gives you one list to organize, search, share, tag, and clean up your filters. Jira admins see every filter on the site, including filters private to other users.</p>
                 <figure>
-                    <img src="../assets/filtering.png" alt="Jira Advanced Filter Manager dashboard showing the filter list, search bar, and tags">
+                    <img src="../assets/filtering.png" alt="Advanced Filter Manager filter list with search, owner and tag filters, tags, owners, viewers, and editors">
                     <figcaption>The filter list, with search, tags, and the bulk actions menu.</figcaption>
                 </figure>
                 <h3>Quick Start</h3>
@@ -146,14 +147,14 @@
                     <li>When the run finishes, the summary shows what was deleted, what was skipped, and what could not be confirmed. If a result is unconfirmed, refresh the list before you try again.</li>
                 </ul>
                 <figure>
-                    <img src="../assets/select+bulk-operation.png" alt="Jira filters selected via checkboxes with bulk actions menu open">
+                    <img src="../assets/select+bulk-operation.png" alt="Selected Jira filters with the Operations menu open showing permissions, owner, tags, and delete actions">
                     <figcaption>Select filters with the checkboxes, then open the bulk actions menu.</figcaption>
                 </figure>
 
                 <h3 id="filter-details-panel">2. Filter Details Panel</h3>
                 <p>Filter names don't always say what a filter does. Open the panel to check the JQL, description, owner, permissions, tags, and what uses the filter, without opening it in Jira.</p>
                 <figure>
-                    <img src="../assets/filter-detail-panel-overview.png" alt="Advanced Filter Manager for Jira showing the filter table and Filter Details Panel with JQL, ownership, and sharing permissions">
+                    <img src="../assets/filter-detail-panel-overview.png" alt="Filter Details Panel beside the filter list showing JQL, owner, viewers, editors, and tags">
                     <figcaption>The details panel, open next to the filter list.</figcaption>
                 </figure>
                 <h4>How to view filter details</h4>
@@ -206,7 +207,7 @@
                     <li>Filter by one or more tags. A filter must match all the tags you select.</li>
                 </ul>
                 <figure>
-                    <img src="../assets/inlineTag-edit.png" alt="Inline tag input field for editing Jira filter tags">
+                    <img src="../assets/inlineTag-edit.png" alt="Inline tag editor open on a Jira filter row with existing tags and tag suggestions">
                     <figcaption>Add or remove tags right on the filter row.</figcaption>
                 </figure>
 
@@ -220,12 +221,16 @@
                     <p>Sharing changes run as bulk operations. They follow Jira permissions: you can only update sharing on filters you can edit. Jira admins can edit any filter they see, but sharing changes still apply only to filters they own. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
                 </div>
                 <figure>
-                    <img src="../assets/bulk-permission-select.png" alt="Bulk permissions modal to configure Jira filter sharing with Groups, Roles, or Users">
+                    <img src="../assets/bulk-permission-select.png" alt="Edit Filters Permissions modal for updating viewers and editors on selected Jira filters">
                     <figcaption>Choose who can view or edit a filter.</figcaption>
                 </figure>
 
                 <h3 id="feature-change-ownership">5. Change Ownership</h3>
                 <p>When people move teams or leave the company, their filters often get stuck. Transfer ownership to another team member so the filters keep working. This runs as a bulk operation and follows Jira permissions: you can only transfer filters you can edit.</p>
+                <figure>
+                    <img src="../assets/bulk-owner-change.png" alt="Change Owner modal with selected Jira filters and a new owner chosen">
+                    <figcaption>Transfer selected filters to a new owner in one operation.</figcaption>
+                </figure>
 
                 <h3 id="feature-orphaned-filters">6. Find Orphaned &amp; Inactive-Owner Filters</h3>
                 <p>Filters owned by people who left quickly become invisible maintenance debt. The <strong>Owner status</strong> filter surfaces them for you:</p>
@@ -236,7 +241,7 @@
                 <p>Combine this with a name or tag search, then transfer ownership in bulk so those filters keep working for the team.</p>
                 <p>When you find a filter owned by an inactive user, open the <a href="#filter-details-panel">Filter Details Panel</a> to check its JQL and sharing before you decide whether to transfer it.</p>
                 <figure>
-                    <img src="../assets/owner-status-filter.png" alt="Filter by Owner dropdown showing the Owner status options">
+                    <img src="../assets/owner-status-filter.png" alt="Filter by Owner menu showing people search and owner status options for inactive and deleted owners">
                     <figcaption>Filter the list by owner status.</figcaption>
                 </figure>
 
@@ -255,6 +260,47 @@
                 <p>Sharing is the one exception. Sharing changes apply only to filters you own, because Jira does not allow sharing changes on someone else's filter. When you run a bulk sharing change, filters you do not own are left out and the app warns you how many were excluded.</p>
                 <p>Admin access also makes the <strong>Deleted owner</strong> filter useful: it finds filters whose owner account has been deleted, so you can transfer or delete them. See <a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a>.</p>
                 <p><strong>Security.</strong> The app does not decide who is an admin in the browser. The server checks the Administer Jira permission, and if that check fails or the permission is missing, the list narrows to the filters you can normally access. No new permissions are requested: the app uses the scopes it already has, and all changes still run as you, the signed-in user.</p>
+                <figure>
+                    <img src="../assets/admin-site-wide.png" alt="Site-wide Advanced Filter Manager list for a Jira admin showing filters from multiple owners">
+                    <figcaption>Jira admins can review and manage filters across the site.</figcaption>
+                </figure>
+
+                <h3 id="feature-from-dashboards">9. Find Filters From Dashboards</h3>
+                <p><span class="doc-tag">New in 3.4.0</span> Open the <strong>From dashboards</strong> tab when you need to know which saved filters a dashboard depends on. Search for and select one or more dashboards. The app reads their dashboard items, detects the saved filters they use, and shows each filter once in the same table as the Filters tab.</p>
+                <figure>
+                    <img src="../assets/from-dashboards-hero.png" alt="From dashboards tab with three dashboards selected and the deduplicated filters detected from their dashboard items">
+                    <figcaption>Select dashboards to see the saved filters they use, with duplicates removed.</figcaption>
+                </figure>
+                <h4>How it works</h4>
+                <ol>
+                    <li>Open <strong>From dashboards</strong>.</li>
+                    <li>Search by dashboard name and select one or more dashboards.</li>
+                    <li>Review the detected filters. Nothing is selected by default.</li>
+                    <li>Narrow the results with the same owner and tag filters as the Filters tab.</li>
+                    <li>Select the filters you want, then use the same Operations menu to update permissions, owner, or tags, or to delete filters.</li>
+                </ol>
+                <p>Your selection is shared between the Filters and From dashboards tabs, so you can build one selection across both views. Use <strong>Clear selection</strong> to start over.</p>
+                <h4>Understand the summary</h4>
+                <p>The summary tells you how many unique filters were detected, how many dashboard items were checked, how many items do not expose a detectable saved filter, and how many items could not be read. This makes the result honest: a dashboard item can use JQL directly, use project or issue data, or come from another app whose configuration does not expose the underlying Jira filter.</p>
+                <figure>
+                    <img src="../assets/from-dashboards-summary.png" alt="From dashboards summary and permissions preflight showing detected filters, dashboard items, and filters that may fail to update">
+                    <figcaption>The summary reports detected filters and items without a detectable filter.</figcaption>
+                </figure>
+                <h4>See where a filter is used</h4>
+                <p>Open the Filter Details Panel from the From dashboards tab to see a <strong>Dashboards</strong> section. It lists the selected dashboards that use the filter, links to those dashboards, and shows how many dashboard items use it in each one. Use this before changing sharing, transferring ownership, or deleting a filter.</p>
+                <figure>
+                    <img src="../assets/from-dashboards-details.png" alt="Filter Details Panel showing dashboard usage, JQL, owner, viewers, editors, and tags for a detected filter">
+                    <figcaption>Check dashboard usage in the details panel before you change a filter.</figcaption>
+                </figure>
+                <h4>Bulk changes and skipped filters</h4>
+                <p>Operations work the same way as in the Filters tab. Before a bulk change runs, the app checks which selected filters are eligible for that action. Eligible filters can proceed, and skipped filters are listed with the reason. For example, sharing changes only apply to filters you own, while owner changes and deletion require ownership or Jira admin permission.</p>
+                <figure>
+                    <img src="../assets/from-dashboards-preflight.png" alt="Delete Filters preflight showing which selected filters will be deleted and which will be skipped">
+                    <figcaption>Preflight separates eligible filters from skipped filters before a bulk change.</figcaption>
+                </figure>
+                <div class="callout">
+                    <p><strong>Detection limits.</strong> Some dashboard items and other apps do not expose their underlying saved filter to Jira. Those items are counted as having no detectable filter instead of being guessed. The app does not call external app services to resolve them.</p>
+                </div>
             </section>
 
             <section id="languages" class="doc-section">

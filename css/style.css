@@ -186,3 +186,10 @@ footer a:hover { opacity: 1; text-decoration: underline; }
         table.doc-table { width: 100%; border-collapse: collapse; }
         table.doc-table th, table.doc-table td { padding: 10px; border: 1px solid var(--border-color); text-align: left; vertical-align: top; }
         table.doc-table thead tr { background: var(--bg-light); }
+/* SEO/AEO, accessibility and performance polish */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}.skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;padding:.75rem 1rem;background:var(--primary-color);color:#fff;z-index:1000;border-radius:4px}
+a:focus-visible,button:focus-visible{outline:3px solid #FFAB00;outline-offset:3px}
+figure img{height:auto}.last-updated{color:var(--text-light);font-size:.95rem;margin-top:.5rem}
+.faq-section{max-width:800px;padding:4rem 1.5rem}.faq-section h2{margin-bottom:1.5rem}.faq-section h3{margin-top:1.5rem}.faq-section p{color:var(--text-light);margin-top:.5rem}.faq-section a{color:var(--primary-color);text-decoration:underline}
+.doc-section a{color:var(--primary-color)} .doc-section a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

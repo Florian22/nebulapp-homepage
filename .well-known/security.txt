@@ -1,0 +1,4 @@
+Contact: https://nebulapp.atlassian.net/servicedesk/customer/portal/1
+Expires: 2027-12-22T00:00:00.000Z
+Preferred-Languages: en, fr
+Canonical: https://nebulapp.ca/.well-known/security.txt

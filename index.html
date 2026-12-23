@@ -3,22 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nebulapp – Secure Jira Cloud Apps Built on Atlassian Forge</title>
-    <meta name="description" content="Nebulapp builds secure, cloud-native Jira apps using Atlassian Forge. Manage filters in bulk, track assignee history, and more.">
+    <title>NebulApp | Jira Cloud Apps for Filters and Assignee History</title>
+    <meta name="description" content="NebulApp builds Jira Cloud apps on Atlassian Forge. Bulk-manage saved Jira filters and view assignee history with focused, secure tools.">
     <link rel="canonical" href="https://nebulapp.ca/">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Nebulapp – Secure Jira Cloud Apps Built on Atlassian Forge">
-    <meta property="og:description" content="Nebulapp builds secure, cloud-native Jira apps using Atlassian Forge. Manage filters in bulk, track assignee history, and more.">
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="NebulApp">
+    <meta name="theme-color" content="#0052CC">
+    <meta property="og:title" content="NebulApp | Jira Cloud Apps for Filters and Assignee History">
+    <meta property="og:description" content="NebulApp builds Jira Cloud apps on Atlassian Forge. Bulk-manage saved Jira filters and view assignee history with focused, secure tools.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nebulapp.ca/">
     <meta property="og:image" content="https://nebulapp.ca/assets/icon-logo.png">
-    <meta property="og:site_name" content="Nebulapp">
+    <meta property="og:image:alt" content="NebulApp logo">
+    <meta property="og:image:width" content="229">
+    <meta property="og:image:height" content="231">
+    <meta property="og:site_name" content="NebulApp">
     <meta property="og:locale" content="en_US">
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Nebulapp – Secure Jira Cloud Apps Built on Atlassian Forge">
-    <meta name="twitter:description" content="Nebulapp builds secure, cloud-native Jira apps using Atlassian Forge. Manage filters in bulk, track assignee history, and more.">
+    <meta name="twitter:title" content="NebulApp | Jira Cloud Apps for Filters and Assignee History">
+    <meta name="twitter:description" content="NebulApp builds Jira Cloud apps on Atlassian Forge. Bulk-manage saved Jira filters and view assignee history with focused, secure tools.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/icon-logo.png">
+    <meta name="twitter:image:alt" content="NebulApp logo">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="apple-touch-icon" href="assets/icon-logo.png">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="icon" type="image/png" href="assets/icon-logo.png">
     <link rel="stylesheet" href="css/style.css">
         <!-- Google tag (gtag.js) -->
@@ -30,64 +39,99 @@
 
         gtag('config', 'G-QL589S3CSD');
     </script>
-    <!-- Structured Data -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Nebulapp",
-        "url": "https://nebulapp.ca",
-        "logo": "https://nebulapp.ca/assets/icon-logo.png",
-        "description": "Nebulapp builds secure, cloud-native Jira apps using Atlassian Forge.",
-        "sameAs": [
-            "https://www.linkedin.com/company/nebulapp"
-        ]
-    }
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://nebulapp.ca/#organization",
+            "name": "NebulApp",
+            "url": "https://nebulapp.ca/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://nebulapp.ca/assets/icon-logo.png",
+                "width": 229,
+                "height": 231
+            },
+            "sameAs": [
+                "https://www.linkedin.com/company/nebulapp"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://nebulapp.ca/#website",
+            "name": "NebulApp",
+            "alternateName": "Nebulapp",
+            "url": "https://nebulapp.ca/",
+            "inLanguage": "en",
+            "publisher": {
+                "@id": "https://nebulapp.ca/#organization"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://nebulapp.ca/#webpage",
+            "url": "https://nebulapp.ca/",
+            "name": "NebulApp | Jira Cloud Apps for Filters and Assignee History",
+            "description": "NebulApp builds Jira Cloud apps on Atlassian Forge. Bulk-manage saved Jira filters and view assignee history with focused, secure tools.",
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://nebulapp.ca/#website"
+            },
+            "publisher": {
+                "@id": "https://nebulapp.ca/#organization"
+            },
+            "dateModified": "2026-12-22"
+        }
+    ]
+}
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- HEADER -->
     <header>
         <div class="logo">
             <a href="index.html">
-                <img src="assets/icon-logo.png" alt="Nebulapp" width="24" height="24">
-                <span>Nebulapp</span>
+                <img src="assets/icon-logo.png" alt="NebulApp" width="24" height="24">
+                <span>NebulApp</span>
             </a>
         </div>
         <button class="menu-toggle" aria-label="Open Menu">
             <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
-        <nav>
+        <nav aria-label="Primary">
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <!-- Uses JS to center align -->
                 <li><a href="#apps-section" onclick="event.preventDefault(); scrollToCenter('apps-section')">Apps</a></li>
-                <li><a href="docs/assignee-history.html">Docs</a></li>
-                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a></li>
+                <li><a href="docs/assignee-history.html">Read documentation</a></li>
+                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <!-- Hero -->
         <section class="hero">
             <div class="container">
-                <h1>Extending Jira <br> with Cloud-Forge Apps</h1>
-                <p>We build scalable, and intuitive apps for the Atlassian ecosystem using the power of Forge.</p>
+                <h1>Jira Cloud apps for filter management and assignee history</h1>
+                <p>NebulApp builds focused Jira Cloud apps on Atlassian Forge. Bulk-manage saved Jira filters, find filters used on dashboards, and see who was assigned to an issue and when.</p>
                 <div class="hero-buttons">
                     <!-- Uses JS to center align -->
                     <a href="#apps-section" onclick="event.preventDefault(); scrollToCenter('apps-section')" class="btn">Explore Apps</a>
-                    <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" class="btn btn-outline" onclick="gtag('event','click',{event_category:'CTA',event_label:'Support - Homepage Hero'});">Get Support</a>
+                    <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" class="btn btn-outline" onclick="gtag('event','click',{event_category:'CTA',event_label:'Support - Homepage Hero'});" rel="noopener noreferrer">Get Support</a>
                 </div>
             </div>
         </section>
 
         <!-- Why Us -->
         <section class="container" style="padding: 4rem 1.5rem; text-align: center;">
-            <h2 style="margin-bottom: 1rem;">Why Nebulapp?</h2>
+            <h2 style="margin-bottom: 1rem;">What is NebulApp?</h2>
             <p style="color: var(--text-light); max-width: 700px; margin: 0 auto;">
-                We specialize in <strong>Atlassian Forge</strong> development, creating apps designed to boost team productivity.
+                NebulApp is an independent Atlassian Marketplace vendor. Its apps run on <strong>Atlassian Forge</strong> for Jira Cloud and solve narrow administration problems without external servers.
             </p>
         </section>
 
@@ -95,32 +139,32 @@
         <section id="apps-section" class="apps-section">
             <div class="container">
                 <div class="section-title">
-                    <h2>Our Apps</h2>
-                    <p>Tools tailored to improve your team's productivity.</p>
+                    <h2>NebulApp Jira Cloud apps</h2>
+                    <p>Two focused tools for Jira administrators, project leads, and power users.</p>
                 </div>
                 <div class="app-grid">
                     <div class="app-card">
                         <div class="app-icon"><img src="assets/assignee-history-icon.png" alt="Assignee History for Jira Cloud logo" loading="lazy" width="64" height="64"/></div>
                         <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                            <h3>Assignee History</h3>
+                            <h3>Assignee History for Jira</h3>
                             <span style="font-size: 0.75rem; background:#DFE1E6; padding:2px 6px; border-radius:3px; font-weight:600;">Jira Cloud</span>
                         </div>
-                        <p>Keep track of every user assigned to a ticket. View avatars, names, and assignment dates instantly in a dedicated issue panel.</p>
+                        <p>See who was assigned to a Jira issue and when. Assignee History shows a clean timeline with avatars, names, timestamps, search, and per-project controls.</p>
                         <div class="app-actions">
-                            <a href="https://marketplace.atlassian.com/apps/1233761/assignee-history" target="_blank" class="btn btn-small" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Assignee History'});">Get on Marketplace</a>
-                            <a href="docs/assignee-history.html" class="btn btn-small" style="background: transparent; border: 1px solid var(--border-color); color: var(--text-dark);" onclick="gtag('event','click',{event_category:'CTA',event_label:'Docs - Assignee History'});">Docs</a>
+                            <a href="https://marketplace.atlassian.com/apps/1233761/assignee-history" target="_blank" class="btn btn-small" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Assignee History'});" rel="noopener noreferrer">Get on Marketplace</a>
+                            <a href="docs/assignee-history.html" class="btn btn-small" style="background: transparent; border: 1px solid var(--border-color); color: var(--text-dark);" onclick="gtag('event','click',{event_category:'CTA',event_label:'Docs - Assignee History'});">Read documentation</a>
                         </div>
                     </div>
                     <div class="app-card">
                         <div class="app-icon"><img src="assets/advanced-filter-logo.png" alt="Advanced Filter Manager for Jira Cloud logo" loading="lazy" width="64" height="64"/></div>
                         <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-                            <h3>Advanced Filter Manager</h3>
+                            <h3>Advanced Filter Manager for Jira</h3>
                             <span style="font-size: 0.75rem; background:#DFE1E6; padding:2px 6px; border-radius:3px; font-weight:600;">Jira Cloud</span>
                         </div>
-                        <p>Take control of your Jira filters with powerful management tools. Organize, share, and maintain filters effortlessly across your JIRA site.</p>
+                        <p>Manage saved Jira filters in bulk. Search and tag filters, inspect JQL and permissions, update sharing, transfer ownership, clean up inactive-owner filters, and find filters used on dashboards.</p>
                         <div class="app-actions">
-                            <a href="https://marketplace.atlassian.com/apps/3338843517/advanced-filter-manager-for-jira" target="_blank" class="btn btn-small" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Advanced Filter Manager'});">Get on Marketplace</a>
-                            <a href="docs/advanced-filter-manager.html" class="btn btn-small" style="background: transparent; border: 1px solid var(--border-color); color: var(--text-dark);" onclick="gtag('event','click',{event_category:'CTA',event_label:'Docs - Advanced Filter Manager'});">Docs</a>
+                            <a href="https://marketplace.atlassian.com/apps/3338843517/advanced-filter-manager-for-jira" target="_blank" class="btn btn-small" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Advanced Filter Manager'});" rel="noopener noreferrer">Get on Marketplace</a>
+                            <a href="docs/advanced-filter-manager.html" class="btn btn-small" style="background: transparent; border: 1px solid var(--border-color); color: var(--text-dark);" onclick="gtag('event','click',{event_category:'CTA',event_label:'Docs - Advanced Filter Manager'});">Read documentation</a>
                         </div>
                     </div>
                     <!-- Do Not delete - placeholder for future apps
@@ -136,6 +180,17 @@
                 </div>
             </div>
         </section>
+        <section class="container faq-section" aria-labelledby="faq-title">
+            <h2 id="faq-title">Frequently asked questions</h2>
+            <h3>What does Advanced Filter Manager do?</h3>
+            <p>Advanced Filter Manager helps Jira users and administrators manage saved filters in bulk. You can search, tag, share, transfer, inspect, and delete filters, and find filters used by selected Jira dashboards.</p>
+            <h3>What does Assignee History do?</h3>
+            <p>Assignee History shows a dedicated timeline of every assignee change on a Jira issue, with names, avatars, and timestamps, without digging through the full issue history.</p>
+            <h3>Do NebulApp apps run on Atlassian Forge?</h3>
+            <p>Yes. NebulApp apps are built for Jira Cloud on Atlassian Forge. Read the <a href="legal/security.html">security statement</a> and <a href="legal/privacy.html">privacy policy</a> for data-handling details.</p>
+            <h3>Where can I install NebulApp apps?</h3>
+            <p>Install Advanced Filter Manager and Assignee History from the Atlassian Marketplace, then follow the linked documentation for setup and usage.</p>
+        </section>
     </main>
 
 
@@ -147,13 +202,13 @@
                 <a href="legal/privacy.html">Privacy Policy</a>
                 <a href="legal/eula.html">EULA</a>
                 <a href="legal/security.html">Security</a>
-                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a>
+                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 Nebulapp. All rights reserved.</p>
+            <p>&copy; 2026 NebulApp. All rights reserved.</p>
         </div>
     </footer>
     
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>

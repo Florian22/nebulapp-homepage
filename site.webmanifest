@@ -1,0 +1,16 @@
+{
+  "name": "NebulApp",
+  "short_name": "NebulApp",
+  "description": "Jira Cloud apps for filter management and assignee history.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0052CC",
+  "icons": [
+    {
+      "src": "/assets/icon-logo.png",
+      "sizes": "229x231",
+      "type": "image/png"
+    }
+  ]
+}

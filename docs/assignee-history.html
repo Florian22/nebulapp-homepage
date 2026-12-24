@@ -3,23 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignee History for Jira Cloud – Documentation | Nebulapp</title>
-    <meta name="description" content="Documentation for Assignee History – view a visual timeline of every assignee change on Jira issues with timestamps, searchable history, and per-project controls.">
+    <title>Assignee History for Jira | See Who Was Assigned and When</title>
+    <meta name="description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
     <link rel="canonical" href="https://nebulapp.ca/docs/assignee-history.html">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Assignee History for Jira Cloud – Documentation">
-    <meta property="og:description" content="View a visual timeline of every assignee change on Jira issues with timestamps, searchable history, and per-project controls.">
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="NebulApp">
+    <meta name="theme-color" content="#0052CC">
+    <meta property="og:title" content="Assignee History for Jira | See Who Was Assigned and When">
+    <meta property="og:description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/assignee-history.html">
-    <meta property="og:image" content="https://nebulapp.ca/assets/assignee-history-icon.png">
-    <meta property="og:site_name" content="Nebulapp">
+    <meta property="og:image" content="https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG">
+    <meta property="og:image:alt" content="Assignee History panel showing a timeline of Jira assignees and assignment dates">
+    <meta property="og:image:width" content="1840">
+    <meta property="og:image:height" content="765">
+    <meta property="og:site_name" content="NebulApp">
     <meta property="og:locale" content="en_US">
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Assignee History for Jira Cloud – Documentation">
-    <meta name="twitter:description" content="View a visual timeline of every assignee change on Jira issues with timestamps, searchable history, and per-project controls.">
-    <meta name="twitter:image" content="https://nebulapp.ca/assets/assignee-history-icon.png">
-    <!-- Note: CSS path uses ../ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Assignee History for Jira | See Who Was Assigned and When">
+    <meta name="twitter:description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
+    <meta name="twitter:image" content="https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG">
+    <meta name="twitter:image:alt" content="Assignee History panel showing a timeline of Jira assignees and assignment dates">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icon-logo.png">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="icon" type="image/png" href="../assets/icon-logo.png">
     <link rel="stylesheet" href="../css/style.css">
     <!-- Google tag (gtag.js) -->
@@ -31,47 +39,106 @@
 
         gtag('config', 'G-QL589S3CSD');
     </script>
-    <!-- Structured Data -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Assignee History for Jira Cloud",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "description": "View a visual timeline of every assignee change on Jira issues with timestamps, searchable history, and per-project controls.",
-        "url": "https://nebulapp.ca/docs/assignee-history.html",
-        "image": "https://nebulapp.ca/assets/assignee-history-icon.png",
-        "author": {
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
             "@type": "Organization",
-            "name": "Nebulapp",
-            "url": "https://nebulapp.ca"
+            "@id": "https://nebulapp.ca/#organization",
+            "name": "NebulApp",
+            "url": "https://nebulapp.ca/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://nebulapp.ca/assets/icon-logo.png",
+                "width": 229,
+                "height": 231
+            },
+            "sameAs": [
+                "https://www.linkedin.com/company/nebulapp"
+            ]
         },
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
+        {
+            "@type": "WebPage",
+            "@id": "https://nebulapp.ca/docs/assignee-history.html#webpage",
+            "url": "https://nebulapp.ca/docs/assignee-history.html",
+            "name": "Assignee History for Jira | See Who Was Assigned and When",
+            "description": "See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.",
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://nebulapp.ca/#website"
+            },
+            "publisher": {
+                "@id": "https://nebulapp.ca/#organization"
+            },
+            "dateModified": "2026-12-22"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://nebulapp.ca/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Documentation",
+                    "item": "https://nebulapp.ca/#apps-section"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Assignee History for Jira",
+                    "item": "https://nebulapp.ca/docs/assignee-history.html"
+                }
+            ]
+        },
+        {
+            "@type": "SoftwareApplication",
+            "name": "Assignee History for Jira",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Jira issue history",
+            "operatingSystem": "Jira Cloud",
+            "description": "See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.",
+            "url": "https://nebulapp.ca/docs/assignee-history.html",
+            "image": "https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG",
+            "screenshot": "https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG",
+            "downloadUrl": "https://marketplace.atlassian.com/apps/1233761/assignee-history",
+            "publisher": {
+                "@id": "https://nebulapp.ca/#organization"
+            },
+            "featureList": [
+                "Visual assignee timeline",
+                "Search assignee history by name",
+                "Per-project enable and disable controls",
+                "Dark mode support"
+            ]
         }
-    }
+    ]
+}
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header>
         <div class="logo">
             <!-- Link goes up one level -->
             <a href="../index.html">
-                <img src="../assets/icon-logo.png" alt="Nebulapp" width="24" height="24">
-                <span>Nebulapp</span>
+                <img src="../assets/icon-logo.png" alt="NebulApp" width="24" height="24">
+                <span>NebulApp</span>
             </a>
         </div>
         <button class="menu-toggle"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
-        <nav>
+        <nav aria-label="Primary">
             <ul class="nav-links">
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="../index.html#apps-section">Apps</a></li>
-                <li><a href="assignee-history.html" class="active">Docs</a></li>
-                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a></li>
+                <li><a href="assignee-history.html" class="active" aria-current="page">Docs</a></li>
+                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a></li>
             </ul>
         </nav>
     </header>
@@ -87,34 +154,39 @@
             <h3 style="margin-top: 1.5rem;">Contents</h3>
             <ul>
                 <li><a href="#overview">Overview</a></li>
+                <li><a href="#who">Who should use it?</a></li>
                 <li><a href="#features">Key Features</a></li>
                 <li><a href="#scopes">Required Scopes</a></li>
                 <li><a href="#install">Installation</a></li>
                 <li><a href="#usage">How to Use</a></li>
                 <li><a href="#licensing">Licensing</a></li>
+                <li><a href="#faq">Frequently asked questions</a></li>
                 <li><a href="#support">Support</a></li>
             </ul>
         </aside>
 
-        <main class="doc-content">
+        <main id="main-content" class="doc-content">
             <div class="doc-header">
                 <div>
-                    <h1>Assignee History</h1>
-                    <p class="lead">Documentation for Jira Cloud</p>
+                    <h1>Assignee History for Jira Cloud</h1>
+                    <p class="lead">See who was assigned to a Jira issue and when, in a clean searchable timeline.</p><p class="last-updated">Last updated: <time datetime="2026-12-22">22 December 2026</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
 
             <section id="overview" class="doc-section">
-                <h2>Overview</h2>
-                <p><strong>Assignee History</strong> is an intuitive Jira Cloud app that keeps track of every user assigned to a ticket. Standard Jira history is often cluttered with field updates, transitions, and comments, making it difficult to see <em>who</em> worked on a ticket and <em>when</em>. This app provides a clean, dedicated panel that shows only the assignee changes — with user avatars, display names, and precise timestamps — so you can instantly trace a ticket's ownership journey.</p>
+                <h2>What is Assignee History?</h2>
+                <p><strong>Assignee History</strong> is an intuitive Jira Cloud app that keeps track of every user assigned to a ticket. Standard Jira history is often cluttered with field updates, transitions, and comments, making it difficult to see <em>who</em> worked on a ticket and <em>when</em>. This app provides a clean, dedicated panel that shows only the assignee changes, with user avatars, display names, and precise timestamps, so you can instantly trace a ticket's ownership journey.</p>
+            <figure><img src="../assets/AssigneeHistoryScreenShot-v3.PNG" alt="Assignee History panel showing a timeline of Jira assignees and assignment dates" width="1840" height="765" loading="eager" decoding="async" fetchpriority="high"><figcaption>The Assignee History panel on a Jira issue.</figcaption></figure>
             </section>
+
+            <section id="who" class="doc-section"><h2>Who should use Assignee History?</h2><p>Use Assignee History if you need to trace issue ownership, audit handoffs, check whether a person was ever assigned to an issue, or avoid digging through Jira's full activity history.</p><h3>How is this different from Jira's built-in history?</h3><p>Jira's built-in history mixes assignee changes with field updates, transitions, and comments. Assignee History isolates assignee changes into one searchable timeline with avatars, display names, and timestamps.</p></section>
 
             <section id="features" class="doc-section">
                 <h2>Key Features</h2>
 
                 <h3 style="margin-top: 2rem;">1. Visual Assignee Timeline</h3>
-                <p>See a clear, reverse-chronological list of every person who was assigned to an issue. Each entry displays the user's <strong>avatar</strong>, <strong>display name</strong>, and the exact <strong>date & time</strong> they were assigned — no more digging through noisy activity feeds.</p>
+                <p>See a clear, reverse-chronological list of every person who was assigned to an issue. Each entry displays the user's <strong>avatar</strong>, <strong>display name</strong>, and the exact <strong>date & time</strong> they were assigned, no more digging through noisy activity feeds.</p>
 
                 <h3 style="margin-top: 2rem;">2. Searchable History</h3>
                 <p>On issues with a long history, use the built-in <strong>search bar</strong> to instantly find whether a specific person was ever assigned to the ticket. Just start typing a name and the list filters in real time.</p>
@@ -136,7 +208,7 @@
 
             <section id="scopes" class="doc-section">
                 <h2>Required Scopes & Data Usage</h2>
-                <p>Assignee History requires a minimal set of permissions to function. We strictly follow the principle of least privilege. <strong>No data is stored by the app</strong> — all information is read directly from Jira's native changelog API at display time.</p>
+                <p>Assignee History requires a minimal set of permissions to function. We strictly follow the principle of least privilege. <strong>No data is stored by the app</strong>, all information is read directly from Jira's native changelog API at display time.</p>
                 <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;" border="1">
                     <thead>
                         <tr style="background: var(--bg-light); text-align: left;">
@@ -168,7 +240,7 @@
             <section id="install" class="doc-section">
                 <h2>Installation</h2>
                 <div style="margin-bottom: 1.5rem; margin-top: 1rem;">
-                    <a href="https://marketplace.atlassian.com/apps/1233498" class="btn" style="background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Assignee History'});">Get it on Atlassian Marketplace</a>
+                    <a href="https://marketplace.atlassian.com/apps/1233761/assignee-history" class="btn" style="background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Assignee History'});">Get it on Atlassian Marketplace</a>
                 </div>
                 <p>Alternatively, you can install it directly from your Jira instance:</p>
                 <ol>
@@ -181,7 +253,7 @@
 
             <section id="usage" class="doc-section">
                 <h2>How to Use</h2>
-                <p>Once installed, the app works automatically — no complex configuration required.</p>
+                <p>Once installed, the app works automatically, no complex configuration required.</p>
                 <ol>
                     <li>Navigate to your project's <strong>Project Settings > Assignee History Settings</strong> and <strong>enable</strong> the app for that project.</li>
                     <li>Open any Jira issue (Bug, Story, Task, etc.) within that project.</li>
@@ -195,10 +267,15 @@
                 <p>Assignee History is a commercial app available on the Atlassian Marketplace. It provides a full-featured free trial period, after which an active license is required for continuous use. You can manage your subscription directly from your Jira administration settings.</p>
             </section>
 
+            <section id="faq" class="doc-section"><h2>Frequently asked questions</h2>
+            <h3>Does Assignee History store issue data?</h3><p>No data is stored by the app for the timeline. Assignee changes are read from Jira's changelog at display time. Per-project enable and disable settings are saved as project properties.</p>
+            <h3>Can I search whether someone was assigned?</h3><p>Yes. Type a name in the panel search bar and the assignee timeline filters in real time.</p>
+            <h3>Can I disable it for a project?</h3><p>Yes. Project administrators can enable or disable Assignee History per project in Project Settings.</p>
+            <h3>Does Assignee History work for Jira Data Center?</h3><p>No. Assignee History is for Jira Cloud.</p></section>
             <section id="support" class="doc-section" style="background: #E6EFFC; padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">
                 <h2>Need Help?</h2>
                 <p style="margin-bottom: 1.5rem;">Encountering issues, have a question, or want to request a feature? Reach out to our support team and we'll be happy to assist you.</p>
-                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" class="btn" style="background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;" onclick="gtag('event','click',{event_category:'CTA',event_label:'Support - Assignee History'});">Contact Support →</a>
+                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" class="btn" style="background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;" onclick="gtag('event','click',{event_category:'CTA',event_label:'Support - Assignee History'});" rel="noopener noreferrer">Contact Support →</a>
             </section>
         </main>
     </div>
@@ -210,14 +287,14 @@
                 <a href="../legal/privacy.html">Privacy Policy</a>
                 <a href="../legal/eula.html">EULA</a>
                 <a href="../legal/security.html">Security</a>
-                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a>
+                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 Nebulapp. All rights reserved.</p>
+            <p>&copy; 2026 NebulApp. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Note: JS path uses ../ -->
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js" defer></script>
 </body>
 </html>

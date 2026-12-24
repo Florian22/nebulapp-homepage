@@ -3,22 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Security Statement – Nebulapp Jira Cloud Apps</title>
-    <meta name="description" content="Security Statement for Nebulapp Jira Cloud apps. All apps run on Atlassian Forge with no external servers, no PII collection, and encrypted data storage.">
+    <title>Security | NebulApp Jira Cloud Apps on Atlassian Forge</title>
+    <meta name="description" content="NebulApp security statement: Jira Cloud apps built on Atlassian Forge, with no external servers and data handling explained.">
     <link rel="canonical" href="https://nebulapp.ca/legal/security.html">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Security Statement – Nebulapp Jira Cloud Apps">
-    <meta property="og:description" content="Security Statement for Nebulapp Jira Cloud apps. All apps run on Atlassian Forge with no external servers, no PII collection, and encrypted data storage.">
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="NebulApp">
+    <meta name="theme-color" content="#0052CC">
+    <meta property="og:title" content="Security | NebulApp Jira Cloud Apps on Atlassian Forge">
+    <meta property="og:description" content="NebulApp security statement: Jira Cloud apps built on Atlassian Forge, with no external servers and data handling explained.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nebulapp.ca/legal/security.html">
     <meta property="og:image" content="https://nebulapp.ca/assets/icon-logo.png">
-    <meta property="og:site_name" content="Nebulapp">
+    <meta property="og:image:alt" content="NebulApp logo">
+    <meta property="og:image:width" content="229">
+    <meta property="og:image:height" content="231">
+    <meta property="og:site_name" content="NebulApp">
     <meta property="og:locale" content="en_US">
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Security Statement – Nebulapp Jira Cloud Apps">
-    <meta name="twitter:description" content="All Nebulapp apps run on Atlassian Forge with no external servers, no PII collection, and encrypted data storage.">
+    <meta name="twitter:title" content="Security | NebulApp Jira Cloud Apps on Atlassian Forge">
+    <meta name="twitter:description" content="NebulApp security statement: Jira Cloud apps built on Atlassian Forge, with no external servers and data handling explained.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/icon-logo.png">
+    <meta name="twitter:image:alt" content="NebulApp logo">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icon-logo.png">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="icon" type="image/png" href="../assets/icon-logo.png">
     <link rel="stylesheet" href="../css/style.css">
         <!-- Google tag (gtag.js) -->
@@ -30,26 +39,87 @@
 
         gtag('config', 'G-QL589S3CSD');
     </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://nebulapp.ca/#organization",
+            "name": "NebulApp",
+            "url": "https://nebulapp.ca/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://nebulapp.ca/assets/icon-logo.png",
+                "width": 229,
+                "height": 231
+            },
+            "sameAs": [
+                "https://www.linkedin.com/company/nebulapp"
+            ]
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://nebulapp.ca/legal/security.html#webpage",
+            "url": "https://nebulapp.ca/legal/security.html",
+            "name": "Security | NebulApp Jira Cloud Apps on Atlassian Forge",
+            "description": "NebulApp security statement: Jira Cloud apps built on Atlassian Forge, with no external servers and data handling explained.",
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://nebulapp.ca/#website"
+            },
+            "publisher": {
+                "@id": "https://nebulapp.ca/#organization"
+            },
+            "dateModified": "2026-12-22"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://nebulapp.ca/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Legal",
+                    "item": "https://nebulapp.ca/legal/privacy.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Security",
+                    "item": "https://nebulapp.ca/legal/security.html"
+                }
+            ]
+        }
+    ]
+}
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <!-- HEADER -->
 <header>
         <div class="logo">
             <a href="../index.html">
-                <img src="../assets/icon-logo.png" alt="Nebulapp" width="24" height="24">
-                <span>Nebulapp</span>
+                <img src="../assets/icon-logo.png" alt="NebulApp" width="24" height="24">
+                <span>NebulApp</span>
             </a>
         </div>
         <button class="menu-toggle" aria-label="Open Menu">
             <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
-        <nav>
+        <nav aria-label="Primary">
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="../index.html" class="active" aria-current="page">Home</a></li>
                 <!-- Uses JS to center align -->
-                <li><a href="#apps-section" onclick="event.preventDefault(); scrollToCenter('apps-section')">Apps</a></li>
-                <li><a href="docs/assignee-history.html">Docs</a></li>
-                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a></li>
+                <li><a href="../index.html#apps-section">Apps</a></li>
+                <li><a href="../docs/advanced-filter-manager.html">Docs</a></li>
+                <li><a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a></li>
             </ul>
         </nav>
     </header>
@@ -68,36 +138,36 @@
         </aside>
 
         <!-- MAIN CONTENT -->
-        <main class="doc-content">
+        <main id="main-content" class="doc-content">
             <div class="doc-header">
                 <h1>Security Statement</h1>
                 <p class="lead">Our commitment to protecting your data.</p>
             </div>
 
             <section class="doc-section">
-                <p>Nebulapp is dedicated to safeguarding the privacy and security of our users' information. We operate in alignment with Atlassian's Shared Security Responsibility Model to ensure robust protection and security measures for customer data. Our commitment extends to adhering to Atlassian's Marketplace App Trust requirements.</p>
+                <p>NebulApp is dedicated to safeguarding the privacy and security of our users' information. We operate in alignment with Atlassian's Shared Security Responsibility Model to ensure robust protection and security measures for customer data. Our commitment extends to adhering to Atlassian's Marketplace App Trust requirements.</p>
             </section>
 
             <section class="doc-section">
                 <h2>Built on Atlassian Forge</h2>
-                <p>Nebulapp's Jira Cloud plugins available on the Atlassian Marketplace have been implemented on <strong>Atlassian Forge</strong>. This implies operating on Atlassian's servers and adhering to their stringent security standards.</p>
+                <p>NebulApp's Jira Cloud plugins available on the Atlassian Marketplace have been implemented on <strong>Atlassian Forge</strong>. This implies operating on Atlassian's servers and adhering to their stringent security standards.</p>
             </section>
 
             <section class="doc-section">
                 <h2>Shared Responsibility</h2>
                 <p>We recommend referring to Atlassian's official documentation on Cloud Security Shared Responsibilities for detailed insights into this collaborative effort.</p>
-                <a href="https://www.atlassian.com/whitepapers/cloud-security-shared-responsibilities" target="_blank" class="btn-outline" style="display:inline-block; padding: 8px 16px; border-radius:4px; font-size: 0.9rem; margin-top: 10px;">View Shared Responsibility Model</a>
+                <a href="https://www.atlassian.com/whitepapers/cloud-security-shared-responsibilities" target="_blank" class="btn-outline" style="display:inline-block; padding: 8px 16px; border-radius:4px; font-size: 0.9rem; margin-top: 10px;" rel="noopener noreferrer">View Shared Responsibility Model</a>
             </section>
 
             <section class="doc-section">
                 <h2>Forge Platform Security</h2>
                 <p>For a deeper understanding of the security aspects related to Atlassian Forge, we encourage users to explore the resources available on Atlassian's developer platform.</p>
-                <p>You can access more information on Forge security by <a href="https://developer.atlassian.com/platform/forge/security/" target="_blank" style="color: var(--primary-color); text-decoration: underline;">visiting this link</a>.</p>
+                <p>You can access more information on Forge security by <a href="https://developer.atlassian.com/platform/forge/security/" target="_blank" style="color: var(--primary-color); text-decoration: underline;" rel="noopener noreferrer">visiting this link</a>.</p>
             </section>
 
             <section class="doc-section">
                 <h2>Our Commitment</h2>
-                <p>Nebulapp remains committed to maintaining the highest standards of security for our products and services. We understand the critical importance of safeguarding customer data and will continue to collaborate with Atlassian and adhere to industry best practices to ensure a secure environment for our users.</p>
+                <p>NebulApp remains committed to maintaining the highest standards of security for our products and services. We understand the critical importance of safeguarding customer data and will continue to collaborate with Atlassian and adhere to industry best practices to ensure a secure environment for our users.</p>
             </section>
         </main>
     </div>
@@ -109,13 +179,13 @@
                 <a href="privacy.html">Privacy Policy</a>
                 <a href="eula.html">EULA</a>
                 <a href="security.html">Security</a>
-                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank">Support</a>
+                <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 Nebulapp. All rights reserved.</p>
+            <p>&copy; 2026 NebulApp. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="../js/main.js"></script>
+    <script src="../js/main.js" defer></script>
 </body>
 </html>

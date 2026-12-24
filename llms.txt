@@ -1,0 +1,15 @@
+# NebulApp
+
+> NebulApp builds Jira Cloud apps on Atlassian Forge: Advanced Filter Manager for bulk saved-filter management and Assignee History for assignee timelines.
+
+## Documentation
+
+- [Advanced Filter Manager for Jira](https://nebulapp.ca/docs/advanced-filter-manager.html): Search, tag, share, transfer, inspect, and bulk-manage saved Jira filters, including filters used on dashboards.
+- [Assignee History for Jira](https://nebulapp.ca/docs/assignee-history.html): See who was assigned to a Jira issue and when.
+
+## Trust
+
+- [Security](https://nebulapp.ca/legal/security.html)
+- [Privacy Policy](https://nebulapp.ca/legal/privacy.html)
+- [EULA](https://nebulapp.ca/legal/eula.html)
+- [Support](https://nebulapp.atlassian.net/servicedesk/customer/portal/1)

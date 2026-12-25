@@ -192,6 +192,7 @@
                         <li><a href="#feature-favorites-search">Manage Favorites &amp; Advanced Searching</a></li>
                         <li><a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a></li>
                         <li><a href="#feature-from-dashboards">Find Filters From Dashboards</a></li>
+                        <li><a href="#next-release">Next Release Changes</a></li>
                     </ul>
                 </li>
                 <li><a href="#languages">Languages</a></li>
@@ -208,7 +209,7 @@
             <div class="doc-header">
                 <div>
                     <h1>Advanced Filter Manager for Jira Cloud</h1>
-                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, and find filters used on dashboards.</p><p class="last-updated">Last updated: <time datetime="2026-12-22">22 December 2026</time></p>
+                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, and find filters used on dashboards.</p><p class="last-updated">Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
@@ -256,7 +257,21 @@
                     <li>Each run is limited to <strong>100 filters</strong>.</li>
                     <li>Type <strong>DELETE</strong> exactly to confirm. The app shows the word in your selected language.</li>
                     <li>You can stop a run in progress with <strong>Stop</strong>.</li>
-                    <li>When the run finishes, the summary shows what was deleted, what was skipped, and what could not be confirmed. If a result is unconfirmed, refresh the list before you try again.</li>
+                    <li>When the run finishes, the summary shows what was deleted, what was skipped, and what could not be confirmed. If a result is unconfirmed, check the filter in Jira before you try again. The app does not repeat the deletion by itself.</li>
+                    <li>The heading is <strong>Deletion complete</strong> only when every filter that could be deleted was deleted. Otherwise it says <strong>No filters were deleted</strong> or <strong>Deletion ended. Review the results below.</strong></li>
+                    <li>For administrators deleting another person's private filter, the app checks that the filter is really gone before reporting success.</li>
+                </ul>
+                <h4>Bulk results and list refresh</h4>
+                <p>After a change to permissions, owners, or tags, the list refreshes by itself. There is no Reload Page Now button. Click <strong>Close</strong> when you have read the results.</p>
+                <ul>
+                    <li>When the list is filtered by owner, filters given to someone else leave the list after an owner change. When it is filtered by tag, filters that lost that tag leave the list after a tag change.</li>
+                    <li>If the current page becomes empty, the list goes to the last page that still has filters.</li>
+                    <li>If new permissions or tags cannot be read back, a warning says <strong>Some rows may be out of date</strong> and suggests reloading the page. The update itself is still reported in the dialog.</li>
+                    <li>The selection is refreshed too, so the next Edit Permissions run does not warn about sharing that was just removed.</li>
+                    <li>Result headings separate complete, partial, and failed updates: <strong>Update complete</strong>, <strong>Update finished. Some changes failed.</strong>, or <strong>No filters were updated</strong>. Only filters that really changed are counted as updated.</li>
+                    <li>Failed permission and owner changes show the reason given by Jira on a line starting with <strong>Reason:</strong>.</li>
+                    <li>Edit Permissions, Edit Owner, and Edit Tags dialogs stay open while an update runs, so Escape or a click outside does not lose the results.</li>
+                    <li>In the Operations menu, only the first choice counts. A quick second click cannot open another dialog on top of the first.</li>
                 </ul>
                 <figure>
                     <img src="../assets/select+bulk-operation.png" alt="Selected Jira filters with the Operations menu open showing permissions, owner, tags, and delete actions" width="1920" height="975" loading="lazy" decoding="async">
@@ -317,6 +332,10 @@
                     <li>Add, remove, or create tags inline on one filter, or through bulk operations.</li>
                     <li><strong>Reuse tags across your site.</strong> Suggestions are shared across your Jira instance, like Jira labels. Pick an existing tag instead of retyping it. Tags no longer in use disappear from the list on their own.</li>
                     <li>Filter by one or more tags. A filter must match all the tags you select.</li>
+                    <li>Pressing <strong>Escape</strong> while editing tags in the table drops only the tag being typed. Tags already added or removed are saved. If nothing was added or removed, Escape closes the editor and saves nothing. To undo a tag that was just added, remove it with its x.</li>
+                    <li>If a colleague added a tag since the page loaded, saving your tags keeps the colleague's tag. If the total goes over 15 tags, tags already saved are kept and the newest additions are dropped.</li>
+                    <li>If tags edited in the table cannot be saved, the app says <strong>Could not save the tags. Refresh the page to see the current tags, then try again.</strong> The row goes back to its previous tags.</li>
+                    <li>After Edit Tags, new tags also appear for filters on other pages and in the From dashboards tab.</li>
                 </ul>
                 <figure>
                     <img src="../assets/inlineTag-edit.png" alt="Inline tag editor open on a Jira filter row with existing tags and tag suggestions" width="1920" height="975" loading="lazy" decoding="async">
@@ -327,10 +346,15 @@
                 <p>See who can access a filter. Make it private, or share it with specific <strong>Users</strong>, <strong>Groups</strong>, <strong>Spaces</strong>, <strong>Space Roles</strong>, or your whole <strong>Organization</strong>.</p>
                 <ul>
                     <li><strong>Space roles:</strong> you can share with any space role you belong to, directly or through a group. The app only shows roles you belong to, so it won't offer an option Jira would reject when you save.</li>
-                    <li><strong>Preflight checks:</strong> before a bulk update, the app flags filters that may fail. That includes filters shared with your whole organization and filters that point to spaces or roles that no longer exist. Review those filters and remove them from the batch if needed.</li>
+                    <li><strong>Editors can change sharing:</strong> Edit Permissions works on filters you own and on filters you can edit, in both the Filters tab and the From dashboards tab. This is the same rule as in Jira. An editor can add viewers, add editors, or set viewers or editors to Private. Filters you can only view are skipped with the message <strong>Sharing can only be changed on filters you own or can edit.</strong></li>
+                    <li><strong>Administrators:</strong> being a Jira administrator is not enough for sharing changes. An administrator also needs to own the filter or have edit access to it.</li>
+                    <li><strong>Losing your own access:</strong> if you edit someone else's filter and set its editors to Private, you can lose your own access to it. The results list it under <strong>You no longer have access</strong>. The change counts as successful, the filter leaves the selection, and only its owner can give access back.</li>
+                    <li><strong>Organization-shared filters:</strong> editors can be added directly to a filter shared with My organization. The filter stays shared with the organization and keeps its existing editors. After saving, the app reads the filter again to confirm the editors. If it cannot confirm them, the result says <strong>Editors not confirmed</strong> and asks you to check the filter in Jira before trying again. If an existing editor cannot be read, for example because its space was deleted, nothing is changed and the result says <strong>Editor not added</strong>.</li>
+                    <li><strong>Adding viewers to organization-shared filters:</strong> no viewer is added, because everyone in the organization can already see the filter. This is not a failure. Results list the filter under <strong>Already visible to the organization</strong> and add <strong>1 not needed</strong> to the count. If nothing else had to change, the heading is <strong>No changes were needed</strong>.</li>
+                    <li><strong>Preflight checks:</strong> filters shared with the organization no longer appear in the <strong>Some filters may fail to update</strong> warning. The dialog shows an information note instead: <strong>Already visible to the organization</strong>, followed by the filter names. The warning now covers only filters that refer to a deleted space, or to a space, group, or role you cannot access.</li>
                 </ul>
                 <div class="callout">
-                    <p>Sharing changes run as bulk operations. They follow Jira permissions: you can only update sharing on filters you can edit. Jira admins can edit any filter they see, but sharing changes still apply only to filters they own. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
+                    <p>Sharing changes run as bulk operations. They follow Jira permissions: the owner and anyone with edit access to a filter can change its sharing. Jira administrators also need to own the filter or have edit access to it. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
                 </div>
                 <figure>
                     <img src="../assets/bulk-permission-select.png" alt="Edit Filters Permissions modal for updating viewers and editors on selected Jira filters" width="1920" height="975" loading="lazy" decoding="async">
@@ -338,7 +362,7 @@
                 </figure>
 
                 <h3 id="feature-change-ownership">5. Change Ownership</h3>
-                <p>When people move teams or leave the company, their filters often get stuck. Transfer ownership to another team member so the filters keep working. This runs as a bulk operation and follows Jira permissions: you can only transfer filters you can edit.</p>
+                <p>When people move teams or leave the company, their filters often get stuck. Transfer ownership to another team member so the filters keep working. This runs as a bulk operation and follows Jira permissions: the owner of a filter or a Jira administrator can change its owner.</p>
                 <figure>
                     <img src="../assets/bulk-owner-change.png" alt="Change Owner modal with selected Jira filters and a new owner chosen" width="1920" height="975" loading="lazy" decoding="async">
                     <figcaption>Transfer selected filters to a new owner in one operation.</figcaption>
@@ -351,6 +375,7 @@
                     <li><strong>Deleted owner:</strong> filters whose owner account has been deleted. <span class="doc-tag">New in 3.2.0</span> This is most useful for Jira admins, who can see every filter on the site. Other users only see filters they can already reach, so this usually returns nothing for them.</li>
                 </ul>
                 <p>Combine this with a name or tag search, then transfer ownership in bulk so those filters keep working for the team.</p>
+                <p>Owner-status checks are more reliable on large sites. If filters are created or deleted during the check, the app reads the affected page up to three times before giving up. <strong>Scan interrupted</strong> has a <strong>Try again</strong> button. If fewer filters were checked than Jira announced, the app checks them all once more. If some are still missing, the list appears with the warning <strong>Some results could not be checked, so this list may be incomplete.</strong> Results are kept until the page is reloaded.</p>
                 <p>When you find a filter owned by an inactive user, open the <a href="#filter-details-panel">Filter Details Panel</a> to check its JQL and sharing before you decide whether to transfer it.</p>
                 <figure>
                     <img src="../assets/owner-status-filter.png" alt="Filter by Owner menu showing people search and owner status options for inactive and deleted owners" width="1920" height="975" loading="lazy" decoding="async">
@@ -360,8 +385,9 @@
                 <h3 id="feature-favorites-search">7. Manage Favorites &amp; Advanced Searching</h3>
                 <p>Beyond bulk changes, the app covers everyday filter management:</p>
                 <ul>
-                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list.</li>
-                    <li><strong>Advanced search:</strong> find filters by name, owner, or tags.</li>
+                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list. If a favorite cannot be changed, the app says <strong>The favorite could not be changed. Try again.</strong> in your language. A filter that was starred or unstarred does not show old information later in the same session.</li>
+                    <li><strong>Advanced search:</strong> find filters by name, owner, or tags. Search by name matches any part of a filter name, in upper or lower case, including names with hyphens, underscores, quotes, or symbols such as 50%_done. Results contain only filters whose name includes the typed text.</li>
+                    <li><strong>Loading and search errors:</strong> if the list cannot be loaded, the message appears inside the page with a <strong>Try again</strong> button and search stays usable. If a search fails, the app warns that some results could not be checked instead of looking like no filter matched. When too many filters match, <strong>Search results limited</strong> is shown in your language.</li>
                     <li><strong>Faster tag and owner searches:</strong> <span class="doc-tag">New in 3.0.0</span> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>
                 </ul>
 
@@ -369,7 +395,7 @@
                 <p><span class="doc-tag">New in 3.2.0</span> If you hold the <strong>Administer Jira</strong> permission, the app shows you every filter on the site, including filters that are private to other users. There is nothing to set up, and no way to opt out. This mirrors Jira's own filter list, which also shows administrators every filter on the site.</p>
                 <p>As an admin, you can use the same bulk actions on any filter you see: change owner, delete, and tag. Your selection stays across pages, with a count ("3 filters selected") and a <strong>Clear selection</strong> button to start over.</p>
                 <p>Filters you can only see because you are an admin carry a <strong>Private</strong> marker next to the filter name. Hovering it shows: "This filter is private to another user. You can see it because you have Jira admin access."</p>
-                <p>Sharing is the one exception. Sharing changes apply only to filters you own, because Jira does not allow sharing changes on someone else's filter. When you run a bulk sharing change, filters you do not own are left out and the app warns you how many were excluded.</p>
+                <p>Sharing is the one exception. Administrators also need to own a filter or have edit access to it before they can change its sharing. When you run a bulk sharing change, filters you neither own nor can edit are left out and the app warns you how many were excluded.</p>
                 <p>Admin access also makes the <strong>Deleted owner</strong> filter useful: it finds filters whose owner account has been deleted, so you can transfer or delete them. See <a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a>.</p>
                 <p><strong>Security.</strong> The app does not decide who is an admin in the browser. The server checks the Administer Jira permission, and if that check fails or the permission is missing, the list narrows to the filters you can normally access. No new permissions are requested: the app uses the scopes it already has, and all changes still run as you, the signed-in user.</p>
                 <figure>
@@ -397,14 +423,33 @@
                 <h4>See where a filter is used</h4>
                 <p>Open the Filter Details Panel from the From dashboards tab to see a <strong>Dashboards</strong> section. It lists the selected dashboards that use the filter, links to those dashboards, and shows how many dashboard items use it in each one. Use this before changing sharing, transferring ownership, or deleting a filter.</p>
                 <h4>Bulk changes and skipped filters</h4>
-                <p>Operations work the same way as in the Filters tab. Before a bulk change runs, the app checks which selected filters are eligible for that action. Eligible filters can proceed, and skipped filters are listed with the reason. For example, sharing changes only apply to filters you own, while owner changes and deletion require ownership or Jira admin permission.</p>
+                <p>Operations work the same way as in the Filters tab. Before a bulk change runs, the app checks which selected filters are eligible for that action. Eligible filters can proceed, and skipped filters are listed with the reason. For example, sharing changes apply to filters you own or can edit, while owner changes and deletion require ownership or Jira admin permission.</p>
                 <figure>
                     <img src="../assets/from-dashboards-preflight.png" alt="Delete Filters preflight showing which selected filters will be deleted and which will be skipped" width="1920" height="975" loading="lazy" decoding="async">
                     <figcaption>Preflight separates eligible filters from skipped filters before a bulk change.</figcaption>
                 </figure>
+                <h4>Detection time and incomplete results</h4>
+                <p>On large dashboards, the app stops starting new reads after 15 seconds and shows what it found. Items it did not read are reported as unreadable. If a whole dashboard could not be read in time, select fewer dashboards and try again. The app also recognizes one more way Jira stores a filter in a dashboard item, so it can detect more filters.</p>
+                <p>When dashboard items could not be read, the message says the preview may be incomplete. When there are more dashboards than the list shows, it says <strong>Not all dashboards are listed. Type a name to narrow the list.</strong> All dashboards returned by the search are shown. Deleted owners are recognized in this tab in every language.</p>
                 <div class="callout">
                     <p><strong>Detection limits.</strong> Some dashboard items and other apps do not expose their underlying saved filter to Jira. Those items are counted as having no detectable filter instead of being guessed. The app does not call external app services to resolve them.</p>
                 </div>
+            </section>
+
+            <section id="next-release" class="doc-section">
+                <h2>Next Release Changes</h2>
+                <p><span class="doc-tag">Next release</span> The next release lets editors change the sharing of filters they do not own, adds editors to filters shared with the whole organization, and refreshes the list after bulk changes without a page reload. It also improves search by name, tag editing, deletion results, dashboard detection, accessibility, and messages.</p>
+                <p>The app asks for no new permission for these changes, and administrators have nothing to approve because of them. Every new text is translated in the app's 10 languages.</p>
+                <h3>Accessibility and languages</h3>
+                <ul>
+                    <li>Checkboxes have names for screen readers: <strong>Select all filters on this page</strong> and <strong>Select</strong> followed by the filter name.</li>
+                    <li>The Owner and Tags filters, the Tags cell, and the fields of the bulk dialogs also have names for screen readers.</li>
+                    <li>An empty Tags cell can be opened from the keyboard with Enter or Space.</li>
+                    <li>Several errors are announced by screen readers when they appear.</li>
+                    <li>Words that always appeared in English are now translated, including No tags, filter and filters in some titles, +2 more, and unknown group or space names.</li>
+                </ul>
+                <h3>Performance and security notes for evaluators</h3>
+                <p>Large groups of filters are read from Jira in parallel instead of one after the other. The From dashboards tab no longer redraws the page continuously. Every change is still made as the signed-in user, and Jira decides whether it is allowed. Filter names are no longer written to the browser console when a bulk change fails.</p>
             </section>
 
             <section id="languages" class="doc-section">
@@ -460,7 +505,7 @@
                 <ul>
                     <li>
                         <strong>Filter Permissions:</strong>
-                        You only see filters you can access in Jira. Filters you can view but not edit still show in the list, but you can't select them for bulk changes. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>. Jira admins are the exception: they see every filter on the site, including filters private to other users, and can select them for bulk changes. Sharing changes stay owner-only, even for admins.
+                        You only see filters you can access in Jira. Filters you can view but not edit still show in the list, but you can't select them for bulk changes. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>. Jira admins are the exception: they see every filter on the site, including filters private to other users, and can select them for bulk changes. Sharing changes require ownership or edit access, even for admins.
                     </li>
                     <li>
                         <strong>Boards in the Details Panel:</strong>
@@ -468,7 +513,7 @@
                     </li>
                     <li>
                         <strong>Organization-shared Filters:</strong>
-                        Jira doesn't let you add specific sharing (users, groups, or project roles) to a filter shared with your whole organization. The app warns you before saving. To add specific permissions, make the filter private first, then set the sharing you need.
+                        Editors can be added directly to a filter shared with your whole organization, and the filter stays shared with the organization. Viewers are not added because everyone in the organization can already see it. If two people change the editors of the same organization-shared filter at the same moment, one change can overwrite the other.
                     </li>
                     <li>
                         <strong>Tags per Filter:</strong>
@@ -486,6 +531,22 @@
                         <strong>Incomplete search results:</strong>
                         <span class="doc-tag">New in 3.0.0</span>
                         If a tag or owner search can't check every candidate, the app shows a warning ("Some results could not be checked") and the list may be incomplete. Refresh the page and try again.
+                    </li>
+                    <li>
+                        <strong>Existing permissions:</strong>
+                        The app cannot remove a single viewer or editor. Private clears all viewers or all editors.
+                    </li>
+                    <li>
+                        <strong>Dashboards:</strong>
+                        Up to 20 dashboards can be selected. Dashboard detection can be incomplete because Jira does not always share the settings of a dashboard item. A filter missing from the results may still be used on a dashboard.
+                    </li>
+                    <li>
+                        <strong>Owner search during changes:</strong>
+                        If a filter is deleted and another is created during an owner search, a missing filter may go unnoticed. This is rare.
+                    </li>
+                    <li>
+                        <strong>After a release:</strong>
+                        A Jira page that was already open can keep showing the old version. Reload it with Ctrl+F5, or Cmd+Shift+R on a Mac.
                     </li>
                     <li>
                         <strong>Unique Tags:</strong>

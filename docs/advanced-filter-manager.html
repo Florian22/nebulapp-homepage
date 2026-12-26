@@ -209,7 +209,7 @@
             <div class="doc-header">
                 <div>
                     <h1>Advanced Filter Manager for Jira Cloud</h1>
-                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, and find filters used on dashboards.</p><p class="last-updated">Last updated: <time datetime="2026-12-25">25 December 2026</time></p>
+                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, and find filters used on dashboards.</p><p class="last-updated">Last updated: <time datetime="2026-12-26">26 December 2026</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
@@ -331,7 +331,7 @@
                 <p>Stop relying on naming conventions to group your filters. Add tags to any filter you can edit, and build categories that make sense to you (for example "q3-okrs" or "frontend-bugs").</p>
                 <ul>
                     <li>Add, remove, or create tags inline on one filter, or through bulk operations.</li>
-                    <li><strong>Reuse tags across your site.</strong> Suggestions are shared across your Jira instance, like Jira labels. Pick an existing tag instead of retyping it. Tags no longer in use disappear from the list on their own.</li>
+                    <li><strong>Reuse tags across your site.</strong> Suggestions are shared across your Jira instance, like Jira labels. Pick an existing tag instead of retyping it. A tag removed in the table leaves the <strong>Filter by Tags</strong> list within a few seconds if no filter uses it any more, without a page reload. A tag that another filter still uses stays in the list, even if you cannot see that filter.</li>
                     <li>Filter by one or more tags. A filter must match all the tags you select.</li>
                     <li>Pressing <strong>Escape</strong> while editing tags in the table drops only the tag being typed. Tags already added or removed are saved. If nothing was added or removed, Escape closes the editor and saves nothing. To undo a tag that was just added, remove it with its x.</li>
                     <li>If a colleague added a tag since the page loaded, saving your tags keeps the colleague's tag. If the total goes over 15 tags, tags already saved are kept and the newest additions are dropped.</li>
@@ -365,6 +365,9 @@
 
                 <h3 id="feature-change-ownership">5. Change Ownership</h3>
                 <p>When people move teams or leave the company, their filters often get stuck. Transfer ownership to another team member so the filters keep working. This runs as a bulk operation and follows Jira permissions: the owner of a filter or a Jira administrator can change its owner.</p>
+                <div class="callout">
+                    <p><strong>Losing access after changing the owner:</strong> the Edit Owner dialog warns under the user field: <strong>After the change, you may lose access to filters that are not shared with you. They will also leave your favorites.</strong> The former owner keeps access only if the filter is shared with them. A filter they lose access to also leaves their favorites, and the star comes back if they get access again. Jira administrators still see the filter in the app, without their star.</p>
+                </div>
                 <figure>
                     <img src="../assets/bulk-owner-change.png" alt="Change Owner modal with selected Jira filters and a new owner chosen" width="1920" height="975" loading="lazy" decoding="async">
                     <figcaption>Transfer selected filters to a new owner in one operation.</figcaption>
@@ -387,8 +390,9 @@
                 <h3 id="feature-favorites-search">7. Manage Favorites &amp; Advanced Searching</h3>
                 <p>Beyond bulk changes, the app covers everyday filter management:</p>
                 <ul>
-                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list. The star changes as soon as you click it. If Jira refuses the change, the star goes back and the app says <strong>The favorite could not be changed. Try again.</strong> in your language. The <strong>Starred by</strong> count follows when Jira has answered. A filter that was starred or unstarred does not show old information later in the same session.</li>
-                    <li><strong>Sorting:</strong> with a tag filter, changing the sort reorders all the tag results, even when there are more than 25. With an owner status filter, sorting also covers all the results. Without a tag or owner status filter, sorting applies only to the 25 filters of the current page.</li>
+                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list. The star and the <strong>Starred by</strong> count change together as soon as you click the star. If Jira refuses the change, both go back and the app says <strong>The favorite could not be changed. Try again.</strong> in your language. A filter that was starred or unstarred does not show old information later in the same session.</li>
+                    <li><strong>Sorting:</strong> on the Filters tab, clicking <strong>Favourites</strong> (the star), <strong>Name</strong>, <strong>Owner</strong>, or <strong>Starred by</strong> sorts the whole list across all pages. This applies with or without a name search, an owner filter, or a tag filter. Sorting with an owner status filter already covered all the results. With more than 25 results, sorting returns to page 1 and the list shows a short loading state, except with an owner status filter. With 25 results or fewer, the new order appears at once. Owner is sorted by the name of the owner. In lists of more than 25 filters, names that start with a symbol, such as [, come before letters. Sorting in the From dashboards tab is unchanged and already covers all the detected filters.</li>
+                    <li><strong>Filter by Owner:</strong> the field is disabled for a short moment right after the app opens, then keeps everything typed in it. This applies to both tabs.</li>
                     <li><strong>Advanced search:</strong> find filters by name, owner, or tags. Search by name matches any part of a filter name, in upper or lower case, including names with hyphens, underscores, quotes, or symbols such as 50%_done. Results contain only filters whose name includes the typed text.</li>
                     <li><strong>Loading and search errors:</strong> if the list cannot be loaded, the message appears inside the page with a <strong>Try again</strong> button and search stays usable. If a search fails, the app warns that some results could not be checked instead of looking like no filter matched. When too many filters match, <strong>Search results limited</strong> is shown in your language.</li>
                     <li><strong>Faster tag and owner searches:</strong> <span class="doc-tag">New in 3.0.0</span> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>
@@ -441,7 +445,7 @@
 
             <section id="next-release" class="doc-section">
                 <h2>Next Release Changes</h2>
-                <p><span class="doc-tag">Next release</span> The next release lets editors change the sharing of filters they do not own, adds editors to filters shared with the whole organization, and refreshes the list after bulk changes without a page reload. It also improves search by name, tag editing, deletion results, dashboard detection, accessibility, and messages.</p>
+                <p><span class="doc-tag">Next release</span> The next release lets editors change the sharing of filters they do not own, adds editors to filters shared with the whole organization, sorts the whole list instead of one page, and refreshes the list after bulk changes without a page reload. It also improves search by name, tag editing, deletion results, dashboard detection, accessibility, and messages.</p>
                 <p>The app asks for no new permission for these changes, and administrators have nothing to approve because of them. Every new text is translated in the app's 10 languages.</p>
                 <h3>Accessibility and languages</h3>
                 <ul>

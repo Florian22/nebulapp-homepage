@@ -325,7 +325,7 @@
                 <h4>Move between filters without losing your selection</h4>
                 <p>Previous and Next follow the filters on the current page, including your search and sort order. Opening, moving through, or closing the panel does not change your selection. You can review details while you prepare a bulk operation and keep your selection.</p>
                 <h4>Read-only access</h4>
-                <p>The panel is for review, not editing. To change JQL, descriptions, names, permissions, or tags, use the app's management tools or Jira. You can inspect any filter you can access, even if you can't edit it and its checkbox is disabled.</p>
+                <p>The panel is for review, not editing. To change JQL, descriptions, names, permissions, or tags, use the app's management tools or Jira. You can inspect any filter you can access, even if you can't edit it.</p>
 
                 <h3 id="feature-filter-tagging">3. Filter Tagging</h3>
                 <p>Stop relying on naming conventions to group your filters. Add tags to any filter you can edit, and build categories that make sense to you (for example "q3-okrs" or "frontend-bugs").</p>
@@ -353,7 +353,7 @@
                     <li><strong>Losing your own access:</strong> if you edit someone else's filter and set its editors to Private, you can lose your own access to it. The results list it under <strong>You no longer have access</strong>. The change counts as successful, the filter leaves the selection, and only its owner can give access back.</li>
                     <li><strong>Organization-shared filters:</strong> editors can be added directly to a filter shared with My organization. The filter stays shared with the organization and keeps its existing editors. After saving, the app reads the filter again to confirm the editors. If it cannot confirm them, the result says <strong>Editors not confirmed</strong> and asks you to check the filter in Jira before trying again. If an existing editor cannot be read, for example because its space was deleted, nothing is changed and the result says <strong>Editor not added</strong>.</li>
                     <li><strong>Adding viewers to organization-shared filters:</strong> no viewer is added, because everyone in the organization can already see the filter. This is not a failure. Results list the filter under <strong>Already visible to the organization</strong> and add <strong>1 not needed</strong> to the count. If nothing else had to change, the heading is <strong>No changes were needed</strong>.</li>
-                    <li><strong>Preflight checks:</strong> filters shared with the organization no longer appear in the <strong>Some filters may fail to update</strong> warning. The dialog shows an information note instead: <strong>Already visible to the organization</strong>, followed by the filter names. The warning now covers only filters that refer to a deleted space, or to a space, group, or role you cannot access.</li>
+                    <li><strong>Preflight checks:</strong> filters shared with the organization no longer appear in the <strong>Some selected filters may fail to update</strong> warning. The dialog shows an information note instead: <strong>Already visible to the organization</strong>, followed by the filter names. The warning now covers only filters that refer to a deleted space, or to a space, group, or role you cannot access.</li>
                 </ul>
                 <div class="callout">
                     <p>Sharing changes run as bulk operations. They follow Jira permissions: the owner and anyone with edit access to a filter can change its sharing. Jira administrators also need to own the filter or have edit access to it. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
@@ -512,7 +512,7 @@
                 <ul>
                     <li>
                         <strong>Filter Permissions:</strong>
-                        You only see filters you can access in Jira. Filters you can view but not edit still show in the list, but you can't select them for bulk changes. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>. Jira admins are the exception: they see every filter on the site, including filters private to other users, and can select them for bulk changes. Sharing changes require ownership or edit access, even for admins.
+                        You only see filters you can access in Jira. You can select any filter you see. Before a bulk change, the app skips the filters you are not allowed to change and tells you which ones. You can still inspect them in the read-only <a href="#filter-details-panel">Filter Details Panel</a>. Jira admins are the exception: they see every filter on the site, including filters private to other users, and can select them for bulk changes. Sharing changes require ownership or edit access, even for admins.
                     </li>
                     <li>
                         <strong>Boards in the Details Panel:</strong>
@@ -554,10 +554,6 @@
                     <li>
                         <strong>After a release:</strong>
                         A Jira page that was already open can keep showing the old version. Reload it with Ctrl+F5, or Cmd+Shift+R on a Mac.
-                    </li>
-                    <li>
-                        <strong>Unique Tags:</strong>
-                        An instance can hold about <strong>2,000 unique tags</strong>. This is a soft limit, not a hard one. If you get close, reuse existing tags or clean up ones you no longer need.
                     </li>
                 </ul>
             </section>

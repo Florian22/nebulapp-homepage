@@ -269,6 +269,7 @@
                     <li>If new permissions or tags cannot be read back, a warning says <strong>Some rows may be out of date</strong> and suggests reloading the page. The update itself is still reported in the dialog.</li>
                     <li>The selection is refreshed too, so the next Edit Permissions run does not warn about sharing that was just removed.</li>
                     <li>Result headings separate complete, partial, and failed updates: <strong>Update complete</strong>, <strong>Update finished. Some changes failed.</strong>, or <strong>No filters were updated</strong>. Only filters that really changed are counted as updated.</li>
+                    <li>The dialog title says <strong>Update Complete</strong> only when at least one change was made and none failed. Viewers that were not needed do not count as failures. Otherwise the dialog keeps its normal title, for example <strong>Change Owner</strong>.</li>
                     <li>Failed permission and owner changes show the reason given by Jira on a line starting with <strong>Reason:</strong>.</li>
                     <li>Edit Permissions, Edit Owner, and Edit Tags dialogs stay open while an update runs, so Escape or a click outside does not lose the results.</li>
                     <li>In the Operations menu, only the first choice counts. A quick second click cannot open another dialog on top of the first.</li>
@@ -336,6 +337,7 @@
                     <li>If a colleague added a tag since the page loaded, saving your tags keeps the colleague's tag. If the total goes over 15 tags, tags already saved are kept and the newest additions are dropped.</li>
                     <li>If tags edited in the table cannot be saved, the app says <strong>Could not save the tags. Refresh the page to see the current tags, then try again.</strong> The row goes back to its previous tags.</li>
                     <li>After Edit Tags, new tags also appear for filters on other pages and in the From dashboards tab.</li>
+                    <li>Tags on filters you cannot edit are read-only: no x is shown and the Tags cell does not open for editing. Edit Tags lists those filters as skipped. Jira administrators can still edit the tags of any filter.</li>
                 </ul>
                 <figure>
                     <img src="../assets/inlineTag-edit.png" alt="Inline tag editor open on a Jira filter row with existing tags and tag suggestions" width="1920" height="975" loading="lazy" decoding="async">
@@ -385,7 +387,8 @@
                 <h3 id="feature-favorites-search">7. Manage Favorites &amp; Advanced Searching</h3>
                 <p>Beyond bulk changes, the app covers everyday filter management:</p>
                 <ul>
-                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list. If a favorite cannot be changed, the app says <strong>The favorite could not be changed. Try again.</strong> in your language. A filter that was starred or unstarred does not show old information later in the same session.</li>
+                    <li><strong>Favorites:</strong> mark a filter as a favorite right from the list. The star changes as soon as you click it. If Jira refuses the change, the star goes back and the app says <strong>The favorite could not be changed. Try again.</strong> in your language. The <strong>Starred by</strong> count follows when Jira has answered. A filter that was starred or unstarred does not show old information later in the same session.</li>
+                    <li><strong>Sorting:</strong> with a tag filter, changing the sort reorders all the tag results, even when there are more than 25. With an owner status filter, sorting also covers all the results. Without a tag or owner status filter, sorting applies only to the 25 filters of the current page.</li>
                     <li><strong>Advanced search:</strong> find filters by name, owner, or tags. Search by name matches any part of a filter name, in upper or lower case, including names with hyphens, underscores, quotes, or symbols such as 50%_done. Results contain only filters whose name includes the typed text.</li>
                     <li><strong>Loading and search errors:</strong> if the list cannot be loaded, the message appears inside the page with a <strong>Try again</strong> button and search stays usable. If a search fails, the app warns that some results could not be checked instead of looking like no filter matched. When too many filters match, <strong>Search results limited</strong> is shown in your language.</li>
                     <li><strong>Faster tag and owner searches:</strong> <span class="doc-tag">New in 3.0.0</span> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>

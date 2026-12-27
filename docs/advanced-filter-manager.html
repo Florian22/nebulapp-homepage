@@ -251,7 +251,7 @@
                 <h3 id="feature-bulk-operations">1. Bulk Operations</h3>
                 <p>Select several filters at once, then update them all in one go. From the bulk actions menu you can change tags, sharing, and owners across dozens of filters at the same time.</p>
                 <p>Not sure about a filter before you change it? Open the <a href="#filter-details-panel">Filter Details Panel</a> to check its JQL, owner, permissions, and what uses it: the boards and subscriptions that depend on it. Your selection stays put while you look.</p>
-                <p><strong>Delete filters in bulk.</strong> <span class="doc-tag">New in 3.0.0</span> Select the filters you no longer need, then delete them all at once from the bulk actions menu.</p>
+                <p><strong>Delete filters in bulk.</strong> Select the filters you no longer need, then delete them all at once from the bulk actions menu.</p>
                 <ul>
                     <li>You can only delete filters you own or administer in Jira.</li>
                     <li>Each run is limited to <strong>100 filters</strong>.</li>
@@ -320,7 +320,7 @@
                         </table>
                     </div>
                 </details>
-                <h4>Check what uses a filter before you change it <span class="doc-tag">New in 3.0.0</span></h4>
+                <h4>Check what uses a filter before you change it</h4>
                 <p>Before you edit, transfer, or delete a filter, check the <strong>Boards</strong> and <strong>Subscriptions</strong> sections. They show what depends on the filter, so you don't break a board or stop someone's subscription updates. Boards load when the panel opens. Use <strong>Show all</strong> to expand the list and <strong>Load more</strong> to fetch the rest. Only boards you can see are listed. If your site doesn't use Jira Software, or the board scope hasn't been approved yet, the Boards section stays hidden instead of showing an error.</p>
                 <h4>Move between filters without losing your selection</h4>
                 <p>Previous and Next follow the filters on the current page, including your search and sort order. Opening, moving through, or closing the panel does not change your selection. You can review details while you prepare a bulk operation and keep your selection.</p>
@@ -377,7 +377,7 @@
                 <p>Filters owned by people who left quickly become invisible maintenance debt. The <strong>Owner status</strong> filter surfaces them for you:</p>
                 <ul>
                     <li><strong>Any inactive owner:</strong> filters whose owner's account has been deactivated.</li>
-                    <li><strong>Deleted owner:</strong> filters whose owner account has been deleted. <span class="doc-tag">New in 3.2.0</span> This is most useful for Jira admins, who can see every filter on the site. Other users only see filters they can already reach, so this usually returns nothing for them.</li>
+                    <li><strong>Deleted owner:</strong> filters whose owner account has been deleted. This is most useful for Jira admins, who can see every filter on the site. Other users only see filters they can already reach, so this usually returns nothing for them.</li>
                 </ul>
                 <p>Combine this with a name or tag search, then transfer ownership in bulk so those filters keep working for the team.</p>
                 <p>Owner-status checks are more reliable on large sites. If filters are created or deleted during the check, the app reads the affected page up to three times before giving up. <strong>Scan interrupted</strong> has a <strong>Try again</strong> button. If fewer filters were checked than Jira announced, the app checks them all once more. If some are still missing, the list appears with the warning <strong>Some results could not be checked, so this list may be incomplete.</strong> Results are kept until the page is reloaded.</p>
@@ -395,11 +395,11 @@
                     <li><strong>Filter by Owner:</strong> the field is disabled for a short moment right after the app opens, then keeps everything typed in it. This applies to both tabs.</li>
                     <li><strong>Advanced search:</strong> find filters by name, owner, or tags. Search by name matches any part of a filter name, in upper or lower case, including names with hyphens, underscores, quotes, or symbols such as 50%_done. Results contain only filters whose name includes the typed text.</li>
                     <li><strong>Loading and search errors:</strong> if the list cannot be loaded, the message appears inside the page with a <strong>Try again</strong> button and search stays usable. If a search fails, the app warns that some results could not be checked instead of looking like no filter matched. When too many filters match, <strong>Search results limited</strong> is shown in your language.</li>
-                    <li><strong>Faster tag and owner searches:</strong> <span class="doc-tag">New in 3.0.0</span> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>
+                    <li><strong>Faster tag and owner searches:</strong> On large lists, tag and owner searches check candidates without loading the full details of every match. Only the filters on the page you're viewing load in full.</li>
                 </ul>
 
                 <h3 id="feature-admin-site-wide">8. Site-wide Filter Management for Jira Admins</h3>
-                <p><span class="doc-tag">New in 3.2.0</span> If you hold the <strong>Administer Jira</strong> permission, the app shows you every filter on the site, including filters that are private to other users. There is nothing to set up, and no way to opt out. This mirrors Jira's own filter list, which also shows administrators every filter on the site.</p>
+                <p>If you hold the <strong>Administer Jira</strong> permission, the app shows you every filter on the site, including filters that are private to other users. There is nothing to set up, and no way to opt out. This mirrors Jira's own filter list, which also shows administrators every filter on the site.</p>
                 <p>As an admin, you can use the same bulk actions on any filter you see: change owner, delete, and tag. Your selection stays across pages, with a count ("3 filters selected") and a <strong>Clear selection</strong> button to start over.</p>
                 <p>Filters you can only see because you are an admin carry a <strong>Private</strong> marker next to the filter name. Hovering it shows: "This filter is private to another user. You can see it because you have Jira admin access."</p>
                 <p>Sharing is the one exception. Administrators also need to own a filter or have edit access to it before they can change its sharing. When you run a bulk sharing change, filters you neither own nor can edit are left out and the app warns you how many were excluded.</p>
@@ -411,7 +411,7 @@
                 </figure>
 
                 <h3 id="feature-from-dashboards">9. Find Filters From Dashboards</h3>
-                <p><span class="doc-tag">New in 3.5.0</span> Open the <strong>From dashboards</strong> tab when you need to know which saved filters a dashboard depends on. Search for and select one or more dashboards. The app reads their dashboard items, detects the saved filters they use, and shows each filter once in the same table as the Filters tab.</p>
+                <p>Open the <strong>From dashboards</strong> tab when you need to know which saved filters a dashboard depends on. Search for and select one or more dashboards. The app reads their dashboard items, detects the saved filters they use, and shows each filter once in the same table as the Filters tab.</p>
                 <figure>
                     <img src="../assets/from-dashboards-hero.png" alt="From dashboards tab with three dashboards selected and the deduplicated filters detected from their dashboard items" width="1920" height="975" loading="lazy" decoding="async">
                     <figcaption>Select dashboards to see the saved filters they use, with duplicates removed.</figcaption>
@@ -461,7 +461,7 @@
 
             <section id="languages" class="doc-section">
                 <h2>Languages</h2>
-                <p>The app follows your Jira language. <span class="doc-tag">New in 3.1.0</span> It is available in 10 languages: English, French, German, Spanish, Italian, Japanese, Dutch, Polish, Portuguese (Brazil), and Portuguese (Portugal).</p>
+                <p>The app follows your Jira language. It is available in 10 languages: English, French, German, Spanish, Italian, Japanese, Dutch, Polish, Portuguese (Brazil), and Portuguese (Portugal).</p>
                 <p>If your Jira language is not one of these, the app shows English.</p>
             </section>
 
@@ -491,7 +491,7 @@
                             </tr>
                             <tr>
                                 <td><code>read:board-scope.admin:jira-software</code></td>
-                                <td>List the Jira Software boards that use a filter in the Filter Details Panel. Your Jira admin needs to approve this scope when you update the app. <span class="doc-tag">New in 3.0.0</span></td>
+                                <td>List the Jira Software boards that use a filter in the Filter Details Panel. Your Jira admin needs to approve this scope when you update the app.</td>
                             </tr>
                             <tr>
                                 <td><code>manage:jira-configuration</code></td>
@@ -516,7 +516,7 @@
                     </li>
                     <li>
                         <strong>Boards in the Details Panel:</strong>
-                        The Boards section only lists boards you can see. If your site doesn't use Jira Software, or the board scope hasn't been approved yet, the section stays hidden instead of showing an error. If loading boards for one filter fails, the section shows "We couldn't load the boards" with a <strong>Try again</strong> button to reload just that filter's boards. <span class="doc-tag">New in 3.0.0</span>
+                        The Boards section only lists boards you can see. If your site doesn't use Jira Software, or the board scope hasn't been approved yet, the section stays hidden instead of showing an error. If loading boards for one filter fails, the section shows "We couldn't load the boards" with a <strong>Try again</strong> button to reload just that filter's boards.
                     </li>
                     <li>
                         <strong>Organization-shared Filters:</strong>
@@ -536,7 +536,7 @@
                     </li>
                     <li>
                         <strong>Incomplete search results:</strong>
-                        <span class="doc-tag">New in 3.0.0</span>
+
                         If a tag or owner search can't check every candidate, the app shows a warning ("Some results could not be checked") and the list may be incomplete. Refresh the page and try again.
                     </li>
                     <li>

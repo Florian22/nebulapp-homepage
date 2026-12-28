@@ -71,7 +71,7 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
-            "dateModified": "2026-12-22"
+            "dateModified": "2026-12-28"
         },
         {
             "@type": "BreadcrumbList",
@@ -141,7 +141,7 @@
         <main id="main-content" class="doc-content">
             <div class="doc-header">
                 <h1>Privacy Policy</h1>
-                <p class="lead">Effective Date: January 1, 2025</p>
+                <p class="lead">Effective Date: December 28, 2026</p>
             </div>
 
             <section class="doc-section">
@@ -152,7 +152,14 @@
                 <h2>Data Collection (App)</h2>
                 <p>We are committed to data minimization and transparency.</p>
                 <p>For most of our apps, including <strong>Assignee History</strong>, our products do not collect or store any customer data. We respect your privacy and do not engage in any form of data collection during your usage of these products inside Jira.</p>
-                <p>For <strong>Advanced Filter Manager</strong>, we only store the essential data required for the app to function properly: <strong>filter IDs and their associated tags</strong>. We do explicitly not retrieve or store the contents of the filters, any issue data, or personally identifiable information (PII).</p>
+                <p>For <strong>Advanced Filter Manager</strong>:</p>
+                <ul>
+                    <li><strong>What the app reads:</strong> to work, the app reads details from Jira, such as filter names, JQL, owners, and sharing settings, and the names of the users, groups, spaces, boards, and dashboards it shows. It does not store these details.</li>
+                    <li><strong>What the app stores:</strong> filter IDs and their associated tags, with a list of the tags in use and how many filters use each one.</li>
+                    <li><strong>During a bulk delete:</strong> the app also stores the Atlassian account ID of the user and the IDs of the selected filters. This record expires after one hour and is then deleted within 48 hours.</li>
+                    <li><strong>What the app does not store:</strong> it does not store names or email addresses from Jira. Tags are text written by your users, so avoid putting personal information in them.</li>
+                    <li><strong>Where the data stays:</strong> the app does not send data outside Atlassian. Stored data is kept in Atlassian Forge storage.</li>
+                </ul>
             </section>
 
             <section class="doc-section">

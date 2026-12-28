@@ -43,8 +43,7 @@ header {
     font-weight: 700;
     color: var(--primary-color);
 }
-.logo a { display: flex; align-items: center; gap: 8px; }
-.logo span { color: var(--text-dark); }
+.logo a { display: flex; align-items: center; min-height: 2.4rem; }
 
 /* Desktop Nav */
 .nav-links { display: flex; gap: 2rem; }

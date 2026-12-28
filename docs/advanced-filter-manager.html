@@ -26,16 +26,16 @@
     <meta property="og:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/advanced-filter-manager.html">
-    <meta property="og:image" content="https://nebulapp.ca/assets/from-dashboards-hero.png">
+    <meta property="og:image" content="https://nebulapp.ca/assets/from-dashboards-3-7-0.png">
     <meta property="og:image:alt" content="Advanced Filter Manager showing deduplicated filters detected from selected Jira dashboards">
     <meta property="og:image:width" content="1920">
-    <meta property="og:image:height" content="975">
+    <meta property="og:image:height" content="952">
     <meta property="og:site_name" content="NebulApp">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Advanced Filter Manager for Jira | Bulk Filter Management">
     <meta name="twitter:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.">
-    <meta name="twitter:image" content="https://nebulapp.ca/assets/from-dashboards-hero.png">
+    <meta name="twitter:image" content="https://nebulapp.ca/assets/from-dashboards-3-7-0.png">
     <meta name="twitter:image:alt" content="Advanced Filter Manager showing deduplicated filters detected from selected Jira dashboards">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="apple-touch-icon" href="../assets/icon-logo.png">
@@ -83,7 +83,7 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
-            "dateModified": "2026-12-27"
+            "dateModified": "2026-12-28"
         },
         {
             "@type": "BreadcrumbList",
@@ -116,8 +116,8 @@
             "operatingSystem": "Jira Cloud",
             "description": "Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.",
             "url": "https://nebulapp.ca/docs/advanced-filter-manager.html",
-            "image": "https://nebulapp.ca/assets/from-dashboards-hero.png",
-            "screenshot": "https://nebulapp.ca/assets/from-dashboards-hero.png",
+            "image": "https://nebulapp.ca/assets/from-dashboards-3-7-0.png",
+            "screenshot": "https://nebulapp.ca/assets/from-dashboards-3-7-0.png",
             "downloadUrl": "https://marketplace.atlassian.com/apps/3338843517/advanced-filter-manager-for-jira",
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
@@ -213,7 +213,7 @@
             <div class="doc-header">
                 <div>
                     <h1>Advanced Filter Manager for Jira Cloud</h1>
-                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.</p><p class="last-updated">Last updated: <time datetime="2026-12-27">27 December 2026</time></p>
+                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.</p><p class="last-updated">Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
@@ -222,7 +222,7 @@
                 <h2>What is Advanced Filter Manager?</h2>
                 <p><strong>Advanced Filter Manager</strong> is a Jira Cloud app for managing saved filters in one place. Jira's built-in filter list works fine for a handful of filters. It gets painful when you have hundreds of them across teams and projects. This app gives you one list to organize, search, share, tag, and clean up your filters, including filters with a JQL problem and filters that have the same JQL. Jira admins see every filter on the site, including filters private to other users.</p>
                 <figure>
-                    <img src="../assets/filters-toolbar-3-7-0.svg" alt="Advanced Filter Manager Filters tab with From dashboards and Duplicates tabs, search, owner, tags, JQL problems, and Operations controls" width="1448" height="395" loading="eager" decoding="async" fetchpriority="high">
+                    <img src="../assets/filters-tab-3-7-0.png" alt="Advanced Filter Manager Filters tab with From dashboards and Duplicates tabs, search, owner, tags, JQL problems, and Operations controls" width="1920" height="740" loading="eager" decoding="async" fetchpriority="high">
                     <figcaption>The Filters tab, with the JQL problems list and the Duplicates tab.</figcaption>
                 </figure>
                 <h3>Quick Start</h3>
@@ -283,14 +283,14 @@
                     <li>In the Operations menu, only the first choice counts. A quick second click cannot open another dialog on top of the first.</li>
                 </ul>
                 <figure>
-                    <img src="../assets/select+bulk-operation.png" alt="Selected Jira filters with the Operations menu open showing permissions, owner, tags, and delete actions" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/bulk-operations-3-7-0.png" alt="Selected Jira filters with the Operations menu open showing permissions, owner, tags, and delete actions" width="1920" height="740" loading="lazy" decoding="async">
                     <figcaption>Select filters with the checkboxes, then open the bulk actions menu.</figcaption>
                 </figure>
 
                 <h3 id="filter-details-panel">2. Filter Details Panel</h3>
                 <p>Filter names don't always say what a filter does. Open the panel to check the JQL, description, owner, permissions, tags, and what uses the filter, without opening it in Jira.</p>
                 <figure>
-                    <img src="../assets/filter-detail-panel-overview.png" alt="Filter Details Panel beside the filter list showing JQL, owner, viewers, editors, and tags" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/details-panel-3-7-0.png" alt="Filter Details Panel beside the filter list showing JQL, description, owner, boards, and subscriptions" width="1920" height="1080" loading="lazy" decoding="async">
                     <figcaption>The details panel, open next to the filter list.</figcaption>
                 </figure>
                 <h4>How to view filter details</h4>
@@ -313,7 +313,7 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr><th scope="row">JQL</th><td>The full Jira Query Language expression, with a Copy button.</td></tr>
+                                <tr><th scope="row">JQL</th><td>The full Jira Query Language expression, with a Copy button. When Jira reports a problem with it, Jira's message and Check again appear below.</td></tr>
                                 <tr><th scope="row">Description</th><td>The description, when one is set.</td></tr>
                                 <tr><th scope="row">Owner</th><td>The owner, with an inactive or deleted account indicator when applicable.</td></tr>
                                 <tr><th scope="row">Starred by</th><td>How many people have starred the filter.</td></tr>
@@ -348,11 +348,11 @@
                     <li>Tags on filters you cannot edit are read-only: no x is shown and the Tags cell does not open for editing. Edit Tags lists those filters as skipped. Jira administrators can still edit the tags of any filter.</li>
                 </ul>
                 <figure>
-                    <img src="../assets/inlineTag-edit.png" alt="Inline tag editor open on a Jira filter row with existing tags and tag suggestions" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/inline-tags-3-7-0.png" alt="Inline tag editor open on a Jira filter row with existing tags and tag suggestions" width="1920" height="900" loading="lazy" decoding="async">
                     <figcaption>Add or remove tags right on the filter row.</figcaption>
                 </figure>
                 <figure>
-                    <img src="../assets/edit-tags-3-7-0.svg" alt="Edit Tags dialog with the compact 2 filters selected panel and fields for tags to add and remove" width="560" height="320" loading="lazy" decoding="async">
+                    <img src="../assets/edit-tags-3-7-0.png" alt="Edit Tags dialog with the compact 2 filters selected panel and fields for tags to add and remove" width="1440" height="800" style="width: 620px" loading="lazy" decoding="async">
                     <figcaption>Edit Tags keeps the selected filters in one compact panel.</figcaption>
                 </figure>
 
@@ -372,7 +372,7 @@
                     <p>Sharing changes run as bulk operations. They follow Jira permissions: the owner and anyone with edit access to a filter can change its sharing. Jira administrators also need to own the filter or have edit access to it. See <a href="#feature-admin-site-wide">Site-wide Filter Management for Jira Admins</a>.</p>
                 </div>
                 <figure>
-                    <img src="../assets/edit-permissions-3-7-0.svg" alt="Edit Filters Permissions dialog with compact panels for filters being updated and filters already visible to the organization" width="560" height="430" loading="lazy" decoding="async">
+                    <img src="../assets/edit-permissions-3-7-0.png" alt="Edit Filters Permissions dialog with compact panels for filters being updated and filters already visible to the organization" width="1440" height="1320" style="width: 620px" loading="lazy" decoding="async">
                     <figcaption>The compact panels explain updated, skipped, and organization-shared filters before saving.</figcaption>
                 </figure>
 
@@ -382,7 +382,7 @@
                     <p><strong>Losing access after changing the owner:</strong> the Edit Owner dialog warns under the user field: <strong>After the change, you may lose access to filters that are not shared with you. They will also leave your favorites.</strong> The former owner keeps access only if the filter is shared with them. A filter they lose access to also leaves their favorites, and the star comes back if they get access again. Jira administrators still see the filter in the app, without their star.</p>
                 </div>
                 <figure>
-                    <img src="../assets/change-owner-3-7-0.svg" alt="Change Owner dialog with the compact 2 filters selected panel and the warning that you may lose access and favorites after the change" width="560" height="450" loading="lazy" decoding="async">
+                    <img src="../assets/change-owner-3-7-0.png" alt="Change Owner dialog with the compact 2 filters selected panel and the warning that you may lose access and favorites after the change" width="1440" height="720" style="width: 620px" loading="lazy" decoding="async">
                     <figcaption>Transfer selected filters to a new owner. The dialog warns about losing access and favorites.</figcaption>
                 </figure>
 
@@ -396,7 +396,7 @@
                 <p>Owner-status checks are more reliable on large sites. If filters are created or deleted during the check, the app reads the affected page up to three times before giving up. <strong>Scan interrupted</strong> has a <strong>Try again</strong> button. If fewer filters were checked than Jira announced, the app checks them all once more. If some are still missing, the list appears with the warning <strong>Some results could not be checked, so this list may be incomplete.</strong> Results are kept until the page is reloaded.</p>
                 <p>When you find a filter owned by an inactive user, open the <a href="#filter-details-panel">Filter Details Panel</a> to check its JQL and sharing before you decide whether to transfer it.</p>
                 <figure>
-                    <img src="../assets/owner-status-filter.png" alt="Filter by Owner menu showing people search and owner status options for inactive and deleted owners" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/owner-status-3-7-0.png" alt="Filter by Owner menu showing people search and owner status options for inactive and deleted owners" width="1920" height="740" loading="lazy" decoding="async">
                     <figcaption>Filter the list by owner status.</figcaption>
                 </figure>
 
@@ -419,14 +419,14 @@
                 <p>Admin access also makes the <strong>Deleted owner</strong> filter useful: it finds filters whose owner account has been deleted, so you can transfer or delete them. See <a href="#feature-orphaned-filters">Find Orphaned &amp; Inactive-Owner Filters</a>.</p>
                 <p><strong>Security.</strong> The app does not decide who is an admin in the browser. The server checks the Administer Jira permission, and if that check fails or the permission is missing, the list narrows to the filters you can normally access. No new permissions are requested: the app uses the scopes it already has, and all changes still run as you, the signed-in user.</p>
                 <figure>
-                    <img src="../assets/admin-site-wide.png" alt="Site-wide Advanced Filter Manager list for a Jira admin showing filters from multiple owners" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/admin-site-wide-3-7-0.png" alt="Site-wide Advanced Filter Manager list for a Jira admin, with filters from several owners and a Private marker on another user's filter" width="1920" height="952" loading="lazy" decoding="async">
                     <figcaption>Jira admins can review and manage filters across the site.</figcaption>
                 </figure>
 
                 <h3 id="feature-from-dashboards">9. Find Filters From Dashboards</h3>
                 <p>Open the <strong>From dashboards</strong> tab when you need to know which saved filters a dashboard depends on. Search for and select one or more dashboards. The app reads their dashboard items, detects the saved filters they use, and shows each filter once in the same table as the Filters tab.</p>
                 <figure>
-                    <img src="../assets/from-dashboards-hero.png" alt="From dashboards tab with three dashboards selected and the deduplicated filters detected from their dashboard items" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/from-dashboards-3-7-0.png" alt="From dashboards tab with three dashboards selected and the deduplicated filters detected from their dashboard items" width="1920" height="952" loading="lazy" decoding="async">
                     <figcaption>Select dashboards to see the saved filters they use, with duplicates removed.</figcaption>
                 </figure>
                 <h4>How it works</h4>
@@ -445,7 +445,7 @@
                 <h4>Bulk changes and skipped filters</h4>
                 <p>Operations work the same way as in the Filters tab. Before a bulk change runs, the app checks which selected filters are eligible for that action. Eligible filters can proceed, and skipped filters are listed with the reason. For example, sharing changes apply to filters you own or can edit, while owner changes and deletion require ownership or Jira admin permission.</p>
                 <figure>
-                    <img src="../assets/from-dashboards-preflight.png" alt="Delete Filters preflight showing which selected filters will be deleted and which will be skipped" width="1920" height="975" loading="lazy" decoding="async">
+                    <img src="../assets/from-dashboards-preflight-3-7-0.png" alt="Delete Filters preflight showing which selected filters will be deleted and which will be skipped" width="1920" height="1000" loading="lazy" decoding="async">
                     <figcaption>Preflight separates eligible filters from skipped filters before a bulk change.</figcaption>
                 </figure>
                 <h4>Detection time and incomplete results</h4>
@@ -457,16 +457,21 @@
                 <h3 id="feature-jql-problems">10. Find Filters With JQL Problems</h3>
                 <p>Use the <strong>JQL problems</strong> list in the Filters toolbar to find filters whose JQL Jira reports a problem with, for example because a field, space, or user was deleted.</p>
                 <figure>
-                    <img src="../assets/jql-problems-3-7-0.svg" alt="Filters tab showing Any JQL problem selected, four filters with warning icons, and Check all again" width="1448" height="585" loading="lazy" decoding="async">
+                    <img src="../assets/jql-problems-3-7-0.png" alt="Filters tab showing Any JQL problem selected, four filters with warning icons, and Check all again" width="1920" height="625" loading="lazy" decoding="async">
                     <figcaption>Filters with a JQL problem, checked with your access.</figcaption>
                 </figure>
                 <ul>
-                    <li>A warning icon appears beside the name of a filter with a problem, in Filters and From dashboards. Pointing at it shows Jira's message. Clicking it opens the details panel.</li>
+                    <li>A warning icon appears beside the name of a filter with a problem, in the Filters, From dashboards, and Duplicates tabs. Pointing at it shows Jira's message. Clicking it opens the details panel.</li>
                     <li>The list combines with the name, owner, and tag searches. Choices are <strong>Any JQL problem</strong>, <strong>Field not found</strong>, <strong>Value not found</strong>, <strong>User not found</strong>, <strong>Syntax error</strong>, and <strong>Other problem</strong>.</li>
                     <li>The first use checks all the filters you can see and shows progress. Changing the type afterwards does not check again.</li>
-                    <li><strong>Check again</strong> in the details panel checks one filter, for example after its JQL was fixed in Jira. <strong>Check all again</strong> above the list checks everything, and the current list stays on screen meanwhile.</li>
+                    <li>After the first check, each type in the list shows how many filters have it. A filter with several problems counts under each of its types.</li>
+                    <li><strong>Check again</strong> in the details panel checks one filter, for example after its JQL was fixed in Jira. <strong>Check all again</strong> above the list checks everything, and the current list stays on screen meanwhile. If that check is interrupted, the earlier results are kept and a message says so.</li>
                     <li>Results are kept until the page is reloaded.</li>
                 </ul>
+                <figure>
+                    <img src="../assets/jql-problem-details-3-7-0.png" alt="Filter Details Panel showing Jira's message about a field that does not exist, and the Check again button" width="800" height="840" style="width: 400px" loading="lazy" decoding="async">
+                    <figcaption>The details panel shows Jira's message and the Check again button.</figcaption>
+                </figure>
                 <div class="callout">
                     <p><strong>Limits.</strong> Filters are checked with your own access. A filter reported to you may still work for its owner. No icon means that Jira reported no problem. It does not prove that the filter returns the right work items. Delete Filters is not offered while this list is shown, because a problem does not mean that a filter is unused.</p>
                 </div>
@@ -474,13 +479,13 @@
                 <h3 id="feature-duplicates">11. Find Duplicate Filters</h3>
                 <p>The <strong>Duplicates</strong> tab lists the filters that have the same JQL, in groups, with the largest group first. Each group shows the JQL, the number of filters, and the number of owners.</p>
                 <figure>
-                    <img src="../assets/duplicates-3-7-0.svg" alt="Duplicates tab showing groups of filters with the same JQL, owner and filter counts, and a Different sort order label" width="1558" height="485" loading="lazy" decoding="async">
-                    <figcaption>Duplicate groups, largest first.</figcaption>
+                    <img src="../assets/duplicates-3-7-0.png" alt="Duplicates tab showing groups of filters with the same JQL, owner and filter counts, and a Different sort order label" width="1920" height="850" loading="lazy" decoding="async">
+                    <figcaption>Duplicate groups, largest first. The first group is open.</figcaption>
                 </figure>
                 <ul>
                     <li>Opening a group shows its filters in the usual table, with the details panel and the bulk operations.</li>
                     <li>Searching by filter name or owner shows every group with at least one matching filter, and always the whole group.</li>
-                    <li>The first opening compares all the filters you can see and shows progress. Results are kept until the page is reloaded or <strong>Check all again</strong> is used.</li>
+                    <li>The first opening compares all the filters you can see and shows progress. Results are kept until the page is reloaded or <strong>Check all again</strong> is used. If a new check is interrupted, the earlier results are kept.</li>
                 </ul>
                 <h4>What counts as the same JQL</h4>
                 <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Difference between two filters</th><th scope="col">Same group?</th></tr></thead><tbody>
@@ -556,7 +561,7 @@
                             </tr>
                             <tr>
                                 <td><code>storage:app</code></td>
-                                <td>Store your tags. Data stays on Atlassian's Forge infrastructure.</td>
+                                <td>Store your tags, and a temporary record during a bulk delete. Data stays on Atlassian's Forge infrastructure.</td>
                             </tr>
                         </tbody>
                     </table>

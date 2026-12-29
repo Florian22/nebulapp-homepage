@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignee History for Jira | See Who Was Assigned and When</title>
-    <meta name="description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
+    <meta name="description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
     <link rel="canonical" href="https://nebulapp.ca/docs/assignee-history.html">
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="NebulApp">
     <meta name="theme-color" content="#0052CC">
     <meta property="og:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta property="og:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
+    <meta property="og:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/assignee-history.html">
     <meta property="og:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
@@ -22,7 +22,7 @@
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta name="twitter:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
+    <meta name="twitter:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
     <meta name="twitter:image:alt" content="Assignee History panel on a Jira work item, showing each assignee change">
     <link rel="manifest" href="../site.webmanifest">
@@ -64,7 +64,7 @@
             "@id": "https://nebulapp.ca/docs/assignee-history.html#webpage",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
             "name": "Assignee History for Jira | See Who Was Assigned and When",
-            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://nebulapp.ca/#website"
@@ -103,7 +103,7 @@
             "applicationCategory": "BusinessApplication",
             "applicationSubCategory": "Jira issue history",
             "operatingSystem": "Jira Cloud",
-            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
             "image": "https://nebulapp.ca/assets/assignee-history-panel.png",
             "screenshot": "https://nebulapp.ca/assets/assignee-history-panel.png",
@@ -111,6 +111,18 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
+            "inLanguage": [
+                "de",
+                "en",
+                "es",
+                "fr",
+                "it",
+                "ja",
+                "nl",
+                "pl",
+                "pt-BR",
+                "pt-PT"
+            ],
             "featureList": [
                 "Assignee timeline with from, to, author, status, and date",
                 "Search people in the history",
@@ -169,9 +181,10 @@
                         <li><a href="#feature-space-settings">Space Settings</a></li>
                         <li><a href="#feature-site-settings">Site Settings for Jira Admins</a></li>
                         <li><a href="#feature-dark-mode">Dark Mode</a></li>
-                        <li><a href="#whats-new">What's New</a></li>
+                        <li><a href="#version-7-3-0">What's New in 7.3.0</a></li>
                     </ul>
                 </li>
+                <li><a href="#languages">Languages</a></li>
                 <li><a href="#scopes">Required Scopes</a></li>
                 <li><a href="#limitations">Limitations</a></li>
                 <li><a href="#install">Installation</a></li>
@@ -276,7 +289,7 @@
                 <ul>
                     <li><strong>Copy</strong> pastes as a table in a spreadsheet.</li>
                     <li><strong>Download CSV</strong> saves a file named after the work item, for example <code>SHOP-142 assignee history.csv</code>.</li>
-                    <li>Dates are in UTC, so files from different people can be compared.</li>
+                    <li>Dates are in UTC, so files from different people can be compared. The column names are in your Jira language.</li>
                 </ul>
                 <details class="doc-details">
                     <summary>All columns in the exports</summary>
@@ -339,18 +352,26 @@
                 </figure>
             </section>
 
-            <section id="whats-new" class="doc-section">
-                <h2>What's New</h2>
-                <p><span class="doc-tag">New</span> This version shows the full story of each assignee change, and adds an export, a report, and an optional view of time.</p>
+            <section id="version-7-3-0" class="doc-section">
+                <h2>What's New in 7.3.0</h2>
+                <p><span class="doc-tag">New in 7.3.0</span> Version 7.3.0 shows the full story of each assignee change, and adds an export, a report, and an optional view of time.</p>
                 <ul>
                     <li><a href="#feature-timeline">Clearer timeline</a>: each change shows from whom, to whom, who made it, and the status at that moment. The panel used to list only the previous assignees.</li>
                     <li><a href="#feature-time-per-person">Time per person</a>, in calendar time or <a href="#feature-working-time">working time</a>. Off by default.</li>
                     <li><a href="#feature-export">Copy and CSV download</a>.</li>
                     <li><a href="#feature-report">Assignee report</a> for a space. Off by default.</li>
                     <li><a href="#feature-site-settings">Site settings</a> for Jira admins, to turn the panel on or off in several spaces at once.</li>
+                    <li><a href="#languages">10 languages</a>: the app follows your Jira language, and so do its dates.</li>
+                    <li><a href="#licensing">License message</a>: without an active license, Jira admins get a <strong>Get a license</strong> button, and everyone else is told to ask a Jira admin.</li>
                     <li>If the history cannot be loaded, the panel says so and has a <strong>Try again</strong> button.</li>
                 </ul>
                 <p>No new permissions. Spaces that already show the panel keep it, and the new options stay off until an admin turns them on.</p>
+            </section>
+
+            <section id="languages" class="doc-section">
+                <h2>Languages</h2>
+                <p>The app follows your Jira language. It is available in 10 languages: English, French, German, Spanish, Italian, Japanese, Dutch, Polish, Portuguese (Brazil), and Portuguese (Portugal).</p>
+                <p>If your Jira language is not one of these, the app shows English. Names of people and statuses stay as they are in Jira. This page uses the English names of the app's buttons and settings.</p>
             </section>
 
             <section id="scopes" class="doc-section">
@@ -415,16 +436,23 @@
             <section id="licensing" class="doc-section">
                 <h2>Licensing</h2>
                 <p>Assignee History is a commercial app available on the Atlassian Marketplace. It provides a full-featured free trial period, after which an active license is required for continuous use. You can manage your subscription directly from your Jira administration settings.</p>
+                <p>Without an active license, the panel and the report show <strong>Assignee History has no active license</strong> instead of the history. A trial counts as an active license.</p>
+                <ul>
+                    <li><strong>Jira admins</strong> can select <strong>Get a license</strong> in the panel, the report, or the site settings. It opens <strong>Manage apps</strong> in Jira.</li>
+                    <li><strong>Everyone else</strong> is told to ask a Jira admin.</li>
+                    <li>The settings still work and are kept. The history itself stays in Jira.</li>
+                </ul>
             </section>
 
             <section id="faq" class="doc-section">
                 <h2>Frequently asked questions</h2>
-                <h3>Why don't I see the panel?</h3><p>The panel is off by default. A space admin turns on <strong>Show Assignee History</strong> in the space settings, or a Jira admin turns it on for the space in the site settings. If the panel says that there is no active license, ask a Jira admin to check it.</p>
+                <h3>Why don't I see the panel?</h3><p>The panel is off by default. A space admin turns on <strong>Show Assignee History</strong> in the space settings, or a Jira admin turns it on for the space in the site settings. If the panel says that there is no active license, a Jira admin can <a href="#licensing">get one</a>.</p>
                 <h3>Does it show changes made before the app was installed?</h3><p>Yes. The app reads the history that Jira already has.</p>
                 <h3>Does Assignee History store issue data?</h3><p>No. Assignee changes are read from Jira each time. The app only saves its settings, in Jira.</p>
                 <h3>Can I search whether someone was assigned?</h3><p>Yes. Type a name in <strong>Search people</strong> and the list filters as you type.</p>
                 <h3>Does it track or rank people?</h3><p>The report is about work items and never ranks people. Time per person shows how long each person had one work item. It is off by default, and a Jira admin has to allow it first.</p>
                 <h3>Who can change the settings?</h3><p>Space admins change the settings of their space. Jira admins can turn the panel on or off in any space from the site settings, and only they can allow time per person for the site.</p>
+                <h3>Which languages are supported?</h3><p>German, English, Spanish, French, Italian, Japanese, Dutch, Polish, Brazilian Portuguese, and European Portuguese. In any other language, the app shows English.</p>
                 <h3>Does Assignee History work for Jira Data Center?</h3><p>No. Assignee History is for Jira Cloud.</p>
             </section>
             <section id="support" class="doc-section" style="background: #E6EFFC; padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">

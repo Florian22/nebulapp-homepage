@@ -5,7 +5,7 @@
 ## Documentation
 
 - [Advanced Filter Manager for Jira](https://nebulapp.ca/docs/advanced-filter-manager.html): Search, tag, share, transfer, inspect, and bulk-manage saved Jira filters, including filters used on dashboards, duplicate filters, and filters with JQL problems.
-- [Assignee History for Jira](https://nebulapp.ca/docs/assignee-history.html): See every assignee change on a Jira work item (from, to, author, status, date), search and export it, measure time per person, and report the work items that changed hands most or have been unassigned longest.
+- [Assignee History for Jira](https://nebulapp.ca/docs/assignee-history.html): See every assignee change on a Jira work item (from, to, author, status, date), search and export it, measure time per person, and report the work items that changed hands most or have been unassigned longest. Available in 10 languages.
 
 ## Trust
 

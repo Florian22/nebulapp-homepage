@@ -4,27 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignee History for Jira | See Who Was Assigned and When</title>
-    <meta name="description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
+    <meta name="description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
     <link rel="canonical" href="https://nebulapp.ca/docs/assignee-history.html">
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="NebulApp">
     <meta name="theme-color" content="#0052CC">
     <meta property="og:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta property="og:description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
+    <meta property="og:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/assignee-history.html">
-    <meta property="og:image" content="https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG">
-    <meta property="og:image:alt" content="Assignee History panel showing a timeline of Jira assignees and assignment dates">
-    <meta property="og:image:width" content="1840">
-    <meta property="og:image:height" content="765">
+    <meta property="og:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
+    <meta property="og:image:alt" content="Assignee History panel on a Jira work item, showing each assignee change">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1523">
     <meta property="og:site_name" content="NebulApp">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta name="twitter:description" content="See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.">
-    <meta name="twitter:image" content="https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG">
-    <meta name="twitter:image:alt" content="Assignee History panel showing a timeline of Jira assignees and assignment dates">
+    <meta name="twitter:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.">
+    <meta name="twitter:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
+    <meta name="twitter:image:alt" content="Assignee History panel on a Jira work item, showing each assignee change">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -64,7 +64,7 @@
             "@id": "https://nebulapp.ca/docs/assignee-history.html#webpage",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
             "name": "Assignee History for Jira | See Who Was Assigned and When",
-            "description": "See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://nebulapp.ca/#website"
@@ -72,7 +72,7 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
-            "dateModified": "2026-12-22"
+            "dateModified": "2026-12-29"
         },
         {
             "@type": "BreadcrumbList",
@@ -103,18 +103,21 @@
             "applicationCategory": "BusinessApplication",
             "applicationSubCategory": "Jira issue history",
             "operatingSystem": "Jira Cloud",
-            "description": "See every Jira assignee change in a clean timeline with names, avatars, timestamps, search, and per-project controls. Documentation for Assignee History.",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space.",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
-            "image": "https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG",
-            "screenshot": "https://nebulapp.ca/assets/AssigneeHistoryScreenShot-v3.PNG",
+            "image": "https://nebulapp.ca/assets/assignee-history-panel.png",
+            "screenshot": "https://nebulapp.ca/assets/assignee-history-panel.png",
             "downloadUrl": "https://marketplace.atlassian.com/apps/1233761/assignee-history",
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
             "featureList": [
-                "Visual assignee timeline",
-                "Search assignee history by name",
-                "Per-project enable and disable controls",
+                "Assignee timeline with from, to, author, status, and date",
+                "Search people in the history",
+                "Copy and CSV download",
+                "Time per person in calendar time or working time",
+                "Report of the work items that changed hands most or have been unassigned longest",
+                "Settings per space and for the site",
                 "Dark mode support"
             ]
         }
@@ -155,10 +158,23 @@
             <ul>
                 <li><a href="#overview">Overview</a></li>
                 <li><a href="#who">Who should use it?</a></li>
-                <li><a href="#features">Key Features</a></li>
+                <li>
+                    <a href="#features">Key Features</a>
+                    <ul style="margin-left: 1rem;">
+                        <li><a href="#feature-timeline">Assignee Timeline</a></li>
+                        <li><a href="#feature-search">Search People</a></li>
+                        <li><a href="#feature-time-per-person">Time per Person</a></li>
+                        <li><a href="#feature-export">Copy and CSV Download</a></li>
+                        <li><a href="#feature-report">Assignee Report</a></li>
+                        <li><a href="#feature-space-settings">Space Settings</a></li>
+                        <li><a href="#feature-site-settings">Site Settings for Jira Admins</a></li>
+                        <li><a href="#feature-dark-mode">Dark Mode</a></li>
+                        <li><a href="#whats-new">What's New</a></li>
+                    </ul>
+                </li>
                 <li><a href="#scopes">Required Scopes</a></li>
+                <li><a href="#limitations">Limitations</a></li>
                 <li><a href="#install">Installation</a></li>
-                <li><a href="#usage">How to Use</a></li>
                 <li><a href="#licensing">Licensing</a></li>
                 <li><a href="#faq">Frequently asked questions</a></li>
                 <li><a href="#support">Support</a></li>
@@ -169,72 +185,214 @@
             <div class="doc-header">
                 <div>
                     <h1>Assignee History for Jira Cloud</h1>
-                    <p class="lead">See who was assigned to a Jira issue and when, in a clean searchable timeline.</p><p class="last-updated">Last updated: <time datetime="2026-12-22">22 December 2026</time></p>
+                    <p class="lead">See every assignee change on a Jira work item: from whom, to whom, who made the change, when, and in which status.</p><p class="last-updated">Last updated: <time datetime="2026-12-29">29 December 2026</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
 
             <section id="overview" class="doc-section">
                 <h2>What is Assignee History?</h2>
-                <p><strong>Assignee History</strong> is an intuitive Jira Cloud app that keeps track of every user assigned to a ticket. Standard Jira history is often cluttered with field updates, transitions, and comments, making it difficult to see <em>who</em> worked on a ticket and <em>when</em>. This app provides a clean, dedicated panel that shows only the assignee changes, with user avatars, display names, and precise timestamps, so you can instantly trace a ticket's ownership journey.</p>
-            <figure><img src="../assets/AssigneeHistoryScreenShot-v3.PNG" alt="Assignee History panel showing a timeline of Jira assignees and assignment dates" width="1840" height="765" loading="eager" decoding="async" fetchpriority="high"><figcaption>The Assignee History panel on a Jira issue.</figcaption></figure>
+                <p><strong>Assignee History</strong> is a Jira Cloud app that adds a panel to your work items with every assignee change, and nothing else. Jira's own history mixes assignee changes with field updates, transitions, and comments, so it is hard to see who had a work item and when. The panel answers that at a glance. A space can also have a report of the work items that change hands most, and an optional view of how long each person had a work item.</p>
+                <figure>
+                    <img src="../assets/assignee-history-panel.png" alt="Assignee History panel on a Jira work item, showing who has it now and five assignee changes with from, to, author, status, and date" width="1920" height="1523" loading="eager" decoding="async" fetchpriority="high">
+                    <figcaption>The Assignee History panel on a Jira work item.</figcaption>
+                </figure>
+                <h3>Quick Start</h3>
+                <ol>
+                    <li>Open the space settings, then <strong>Assignee History Settings</strong>.</li>
+                    <li>Turn on <strong>Show Assignee History</strong>. It is off until a space admin turns it on.</li>
+                    <li>Open any work item in that space, then the <strong>Assignee History</strong> panel.</li>
+                    <li>Turn on the <a href="#feature-report">assignee report</a> or <a href="#feature-time-per-person">time per person</a> if you need them.</li>
+                </ol>
+                <div class="callout"><p>Jira now says <strong>work item</strong> for issue and <strong>space</strong> for project. The app and this page use the new words.</p></div>
             </section>
 
-            <section id="who" class="doc-section"><h2>Who should use Assignee History?</h2><p>Use Assignee History if you need to trace issue ownership, audit handoffs, check whether a person was ever assigned to an issue, or avoid digging through Jira's full activity history.</p><h3>How is this different from Jira's built-in history?</h3><p>Jira's built-in history mixes assignee changes with field updates, transitions, and comments. Assignee History isolates assignee changes into one searchable timeline with avatars, display names, and timestamps.</p></section>
+            <section id="who" class="doc-section">
+                <h2>Who should use Assignee History?</h2>
+                <p>Use Assignee History if you need to trace who owned a work item, review handoffs, check whether someone was ever assigned, or find work items that keep changing hands or wait without an assignee.</p>
+                <h3>What can Assignee History do?</h3>
+                <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Task</th><th scope="col">What the app does</th></tr></thead><tbody>
+                <tr><th scope="row">Trace ownership</th><td>Lists every assignee change with from, to, author, status, and date.</td></tr>
+                <tr><th scope="row">See who has it now</th><td>Shows the current assignee and for how long, at the top of the panel.</td></tr>
+                <tr><th scope="row">Find a person</th><td>Searches the people in the history of a work item.</td></tr>
+                <tr><th scope="row">Measure time</th><td>Shows how long each person had a work item, in calendar time or working time. Optional.</td></tr>
+                <tr><th scope="row">Export</th><td>Copies what you see, or downloads it as a CSV file.</td></tr>
+                <tr><th scope="row">Review a space</th><td>Lists the work items that changed hands most, or have been unassigned longest. Optional.</td></tr>
+                </tbody></table></div>
+                <h3>How is this different from Jira's built-in history?</h3>
+                <p>Jira's built-in history lists every change to a work item. Assignee History only keeps the assignee changes, adds the status at that moment, and puts them in one searchable list.</p>
+            </section>
 
             <section id="features" class="doc-section">
-                <h2>Key Features</h2>
+                <h2>Key Features &amp; Usage</h2>
 
-                <h3 style="margin-top: 2rem;">1. Visual Assignee Timeline</h3>
-                <p>See a clear, reverse-chronological list of every person who was assigned to an issue. Each entry displays the user's <strong>avatar</strong>, <strong>display name</strong>, and the exact <strong>date & time</strong> they were assigned, no more digging through noisy activity feeds.</p>
-
-                <h3 style="margin-top: 2rem;">2. Searchable History</h3>
-                <p>On issues with a long history, use the built-in <strong>search bar</strong> to instantly find whether a specific person was ever assigned to the ticket. Just start typing a name and the list filters in real time.</p>
-
-                <h3 style="margin-top: 2rem;">3. Per-Project Enable/Disable</h3>
-                <p>Assignee History can be enabled or disabled on a per-project basis through the <strong>Project Settings</strong> page. This gives project administrators full control over which projects display the panel, keeping things clean for teams that don't need it.</p>
-
-                <h3 style="margin-top: 2rem;">4. Graceful Handling of Edge Cases</h3>
-                <p>The app intelligently handles common scenarios:</p>
+                <h3 id="feature-timeline">1. Assignee Timeline</h3>
+                <p>The top of the panel says who has the work item and for how long, for example <strong>With Maya Chen for 7 days</strong>, with the number of changes and people since it was created. Below it, the changes are listed with the most recent first.</p>
+                <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Each change shows</th><th scope="col">Meaning</th></tr></thead><tbody>
+                <tr><th scope="row">From and To</th><td>Who had the work item before, and who received it. <strong>Unassigned</strong> means nobody.</td></tr>
+                <tr><th scope="row">Changed by</th><td>Who made the change.</td></tr>
+                <tr><th scope="row">Self-assigned</th><td>The person assigned the work item to themselves.</td></tr>
+                <tr><th scope="row">App</th><td>An app or an automation rule made the change.</td></tr>
+                <tr><th scope="row">Status</th><td>The status of the work item right after the change.</td></tr>
+                <tr><th scope="row">Date</th><td>The date and time in your time zone, and how long ago it was.</td></tr>
+                </tbody></table></div>
                 <ul>
-                    <li><strong>Unassigned:</strong> If a ticket was unassigned at any point, the entry clearly shows "Unassigned" in the timeline.</li>
-                    <li><strong>Former Users:</strong> If a user account has been deleted or deactivated, the entry displays "Former User" instead of breaking.</li>
-                    <li><strong>No Reassignments:</strong> If the issue has never been reassigned, a friendly message is shown: <em>"The issue has not been re-assigned yet."</em></li>
+                    <li>The panel shows 10 changes at first. Select <strong>Show more</strong> for older ones. The list ends with who created the work item.</li>
+                    <li>When you reassign the work item, the panel updates by itself. You do not need to reload the page.</li>
+                    <li>If the assignee never changed, the panel says <strong>No assignee changes yet</strong> and who has had the work item since it was created.</li>
+                    <li>People whose account was deleted are shown as <strong>Former user</strong>.</li>
                 </ul>
 
-                <h3 style="margin-top: 2rem;">5. Dark Mode Support</h3>
-                <p>The app fully supports Jira's dark theme, automatically adapting its appearance to match your current Jira color scheme for a seamless experience.</p>
+                <h3 id="feature-search">2. Search People</h3>
+                <p>Type a name in <strong>Search people</strong> and the list filters as you type. It finds the person who had the work item, the one who received it, and the one who made the change. Search also works in the time per person view.</p>
+                <figure>
+                    <img src="../assets/assignee-history-search.png" alt="Assignee History panel filtered with the name Lucas, showing the three changes that involve this person" width="456" height="630" loading="lazy" decoding="async">
+                    <figcaption>Searching for a name keeps the changes that involve this person.</figcaption>
+                </figure>
+
+                <h3 id="feature-time-per-person">3. Time per Person</h3>
+                <p>This optional view shows how long each person had the work item, how many times it was assigned to them, and their share of the total. Time without an assignee has its own line. Select <strong>Time per person</strong> at the top of the panel to open it.</p>
+                <figure>
+                    <img src="../assets/assignee-history-time-per-person.png" alt="Time per person for the same work item, in calendar time on the left and in working time on the right" width="1840" height="1342" loading="lazy" decoding="async">
+                    <figcaption>The same work item in calendar time (left) and in working time (right).</figcaption>
+                </figure>
+                <h4>How to turn it on</h4>
+                <p>Time per person is off by default and needs two steps, so that your site decides first whether to use it.</p>
+                <ol>
+                    <li>A Jira admin turns on <strong>Allow time per person</strong> in the <a href="#feature-site-settings">site settings</a>. This does not turn it on in any space.</li>
+                    <li>A space admin turns on <strong>Show time per person</strong> in the <a href="#feature-space-settings">space settings</a>. A Jira admin can also do it for a space from the site settings.</li>
+                </ol>
+                <h4 id="feature-working-time">Count working time only</h4>
+                <p>By default, time per person is calendar time, with nights and weekends included. A space can count only its working days and hours instead:</p>
+                <ol>
+                    <li>In the space settings, turn on <strong>Count working time only</strong>.</li>
+                    <li>Choose the working days, the start and end time, and the time zone.</li>
+                    <li>Select <strong>Save</strong>.</li>
+                </ol>
+                <p>The note below the list says which days and hours are counted, and how long a day is. For example, with 9:00 to 17:00, <strong>1d = 8 hours</strong>. Public holidays still count.</p>
+
+                <h3 id="feature-export">4. Copy and CSV Download</h3>
+                <p><strong>Copy</strong> and <strong>Download CSV</strong> are below the changes, the time per person, and the report. They export what you see, so a search applies to them too.</p>
+                <ul>
+                    <li><strong>Copy</strong> pastes as a table in a spreadsheet.</li>
+                    <li><strong>Download CSV</strong> saves a file named after the work item, for example <code>SHOP-142 assignee history.csv</code>.</li>
+                    <li>Dates are in UTC, so files from different people can be compared.</li>
+                </ul>
+                <details class="doc-details">
+                    <summary>All columns in the exports</summary>
+                    <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Export</th><th scope="col">Columns</th></tr></thead><tbody>
+                    <tr><th scope="row">Changes</th><td>Date (UTC), From, To, Changed by, Status</td></tr>
+                    <tr><th scope="row">Time per person</th><td>Person, Hours (or Working hours), Percent, Times assigned</td></tr>
+                    <tr><th scope="row">Changed hands most</th><td>Work item, Summary, Status, Assignee now, Assignee changes</td></tr>
+                    <tr><th scope="row">Unassigned longest</th><td>Work item, Summary, Status, Unassigned since (UTC)</td></tr>
+                    </tbody></table></div>
+                </details>
+
+                <h3 id="feature-report">5. Assignee Report</h3>
+                <p>The report is a page in the space with the work items that may need attention. It is about work items: it does not count or rank people. Everyone only sees the work items they can open in Jira. Select a key to open the work item.</p>
+                <p>The report is off by default. A space admin adds it with <strong>Show the assignee report</strong> in the <a href="#feature-space-settings">space settings</a>. The <strong>Assignee report</strong> page then appears in the space navigation.</p>
+                <h4>Changed hands most</h4>
+                <p>The work items that changed assignee at least twice in the last 30, 90, or 365 days, with the most changes first.</p>
+                <figure>
+                    <img src="../assets/assignee-history-report-changes.png" alt="Assignee report with the work items that changed hands most in the last 90 days, their status, assignee, and number of changes" width="1925" height="938" loading="lazy" decoding="async">
+                    <figcaption>The work items that changed hands most in the last 90 days.</figcaption>
+                </figure>
+                <h4>Unassigned longest</h4>
+                <p>The unresolved work items without an assignee, with the longest wait first. The wait starts when the work item lost its assignee, or when it was created if it never had one.</p>
+                <figure>
+                    <img src="../assets/assignee-history-report-unassigned.png" alt="Assignee report with the unresolved work items that have been unassigned longest, and since when" width="1925" height="1043" loading="lazy" decoding="async">
+                    <figcaption>The unresolved work items that have been unassigned longest.</figcaption>
+                </figure>
+
+                <h3 id="feature-space-settings">6. Space Settings</h3>
+                <p>Space admins choose what the app shows in their space. Open the space settings, then <strong>Assignee History Settings</strong>. Everything is off by default.</p>
+                <figure>
+                    <img src="../assets/assignee-history-space-settings.png" alt="Assignee History space settings with switches for the panel, the report, time per person, and working time, and the working days and hours" width="1760" height="1298" loading="lazy" decoding="async">
+                    <figcaption>The settings of a space, with working time turned on.</figcaption>
+                </figure>
+                <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Setting</th><th scope="col">What it does</th></tr></thead><tbody>
+                <tr><th scope="row">Show Assignee History</th><td>Adds the panel to every work item in the space.</td></tr>
+                <tr><th scope="row">Show the assignee report</th><td>Adds the report page to the space.</td></tr>
+                <tr><th scope="row">Show time per person</th><td>Adds the time per person view to the panel. It cannot be changed until a Jira admin allows it for the site.</td></tr>
+                <tr><th scope="row">Count working time only</th><td>Leaves nights and days off out of time per person. It appears once time per person is on.</td></tr>
+                </tbody></table></div>
+
+                <h3 id="feature-site-settings">7. Site Settings for Jira Admins</h3>
+                <p>Jira admins decide whether time per person can be used on the site. In the Jira settings, open <strong>Apps</strong>, then <strong>Assignee History</strong>.</p>
+                <figure>
+                    <img src="../assets/assignee-history-site-settings.png" alt="Assignee History site settings with Allow time per person turned on and a searchable list of spaces" width="1760" height="1240" loading="lazy" decoding="async">
+                    <figcaption>Allow time per person, then choose the spaces that show it.</figcaption>
+                </figure>
+                <ul>
+                    <li>Once <strong>Allow time per person</strong> is on, you can search the spaces and turn it on for each one.</li>
+                    <li>If you turn it off, time per person is hidden everywhere. Each space keeps its choice for later.</li>
+                    <li>A space where the panel is off says <strong>Assignee History is off in this space</strong>.</li>
+                </ul>
+
+                <h3 id="feature-dark-mode">8. Dark Mode</h3>
+                <p>The panel, the report, and the settings follow your Jira theme.</p>
+                <figure>
+                    <img src="../assets/assignee-history-dark-mode.png" alt="Assignee History panel in dark mode, with the changes on the left and time per person on the right" width="1840" height="1896" loading="lazy" decoding="async">
+                    <figcaption>The changes and the time per person in dark mode.</figcaption>
+                </figure>
+            </section>
+
+            <section id="whats-new" class="doc-section">
+                <h2>What's New</h2>
+                <p><span class="doc-tag">New</span> This version shows the full story of each assignee change, and adds an export, a report, and an optional view of time.</p>
+                <ul>
+                    <li><a href="#feature-timeline">Clearer timeline</a>: each change shows from whom, to whom, who made it, and the status at that moment. The panel used to list only the previous assignees.</li>
+                    <li><a href="#feature-time-per-person">Time per person</a>, in calendar time or <a href="#feature-working-time">working time</a>. Off by default.</li>
+                    <li><a href="#feature-export">Copy and CSV download</a>.</li>
+                    <li><a href="#feature-report">Assignee report</a> for a space. Off by default.</li>
+                    <li><a href="#feature-site-settings">Site settings</a> for Jira admins.</li>
+                    <li>If the history cannot be loaded, the panel says so and has a <strong>Try again</strong> button.</li>
+                </ul>
+                <p>No new permissions. Spaces that already show the panel keep it, and the new options stay off until an admin turns them on.</p>
             </section>
 
             <section id="scopes" class="doc-section">
-                <h2>Required Scopes & Data Usage</h2>
-                <p>Assignee History requires a minimal set of permissions to function. We strictly follow the principle of least privilege. <strong>No data is stored by the app</strong>, all information is read directly from Jira's native changelog API at display time.</p>
-                <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;" border="1">
-                    <thead>
-                        <tr style="background: var(--bg-light); text-align: left;">
-                            <th style="padding: 10px; border: 1px solid var(--border-color);">Scope</th>
-                            <th style="padding: 10px; border: 1px solid var(--border-color);">Why It Is Required</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);"><code>read:jira-work</code></td>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);">Allows the app to read the issue changelog to extract assignee change events and their timestamps.</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);"><code>read:jira-user</code></td>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);">Required to fetch user display names and avatars for each assignee entry in the history.</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);"><code>read:project.property:jira</code></td>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);">Required to read the per-project enable/disable setting so the app knows whether to display the panel.</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);"><code>write:project.property:jira</code></td>
-                            <td style="padding: 10px; border: 1px solid var(--border-color);">Required to save the per-project enable/disable toggle when a project administrator changes the setting.</td>
-                        </tr>
-                    </tbody>
-                </table>
+                <h2>Required Scopes &amp; Data Usage</h2>
+                <p>The app only asks for what it needs. It reads the history from Jira each time you open the panel or the report, and <strong>does not store data about your work items or users</strong>. It only saves its settings, in Jira.</p>
+                <div class="table-wrap">
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Scope</th>
+                                <th scope="col">Why It Is Required</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>read:jira-work</code></td>
+                                <td>Read the history of a work item, and find the work items of the report.</td>
+                            </tr>
+                            <tr>
+                                <td><code>read:jira-user</code></td>
+                                <td>Show the names and avatars of the people in the history.</td>
+                            </tr>
+                            <tr>
+                                <td><code>read:project.property:jira</code></td>
+                                <td>Read the settings of a space, to know what to show.</td>
+                            </tr>
+                            <tr>
+                                <td><code>write:project.property:jira</code></td>
+                                <td>Save the settings of a space when an admin changes them.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="limitations" class="doc-section">
+                <h2>Technical Limitations</h2>
+                <ul>
+                    <li><strong>Report size:</strong> each list shows up to 50 work items. The report reads up to 1,000 work items and says when there are more: the most recently updated ones for <strong>Changed hands most</strong>, and the oldest ones for <strong>Unassigned longest</strong>.</li>
+                    <li><strong>Resolution:</strong> <strong>Unassigned longest</strong> uses the resolution, not the status. If your workflow never sets a resolution, finished work items without an assignee stay in the list.</li>
+                    <li><strong>Finished work items:</strong> time per person counts until now, even when the work item is done.</li>
+                    <li><strong>Working time:</strong> there is one schedule per space. Public holidays, days off, and people in other time zones are not taken into account. The end of the day has to be after its start, so night shifts are not supported.</li>
+                    <li><strong>New work items:</strong> Jira can need a minute before a new work item appears in the report.</li>
+                </ul>
             </section>
 
             <section id="install" class="doc-section">
@@ -242,23 +400,13 @@
                 <div style="margin-bottom: 1.5rem; margin-top: 1rem;">
                     <a href="https://marketplace.atlassian.com/apps/1233761/assignee-history" class="btn" style="background: var(--primary-color); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;" onclick="gtag('event','click',{event_category:'CTA',event_label:'Marketplace - Assignee History'});">Get it on Atlassian Marketplace</a>
                 </div>
-                <p>Alternatively, you can install it directly from your Jira instance:</p>
+                <p>Or install it from Jira:</p>
                 <ol>
                     <li>Log into your Jira instance as an administrator.</li>
-                    <li>Go to <strong>Apps > Find new apps</strong>.</li>
+                    <li>Go to <strong>Apps &gt; Find new apps</strong>.</li>
                     <li>Search for "Assignee History".</li>
-                    <li>Click <strong>Try it free</strong> to install. Accept the required scopes.</li>
-                </ol>
-            </section>
-
-            <section id="usage" class="doc-section">
-                <h2>How to Use</h2>
-                <p>Once installed, the app works automatically, no complex configuration required.</p>
-                <ol>
-                    <li>Navigate to your project's <strong>Project Settings > Assignee History Settings</strong> and <strong>enable</strong> the app for that project.</li>
-                    <li>Open any Jira issue (Bug, Story, Task, etc.) within that project.</li>
-                    <li>Look for the <strong>Assignee History</strong> panel in the issue context area.</li>
-                    <li>The full assignee timeline loads automatically. Use the search bar to filter by name if needed.</li>
+                    <li>Click <strong>Try it free</strong>. Accept the required scopes.</li>
+                    <li>Turn on the panel in each space that needs it, as explained in <a href="#feature-space-settings">Space Settings</a>.</li>
                 </ol>
             </section>
 
@@ -267,11 +415,16 @@
                 <p>Assignee History is a commercial app available on the Atlassian Marketplace. It provides a full-featured free trial period, after which an active license is required for continuous use. You can manage your subscription directly from your Jira administration settings.</p>
             </section>
 
-            <section id="faq" class="doc-section"><h2>Frequently asked questions</h2>
-            <h3>Does Assignee History store issue data?</h3><p>No data is stored by the app for the timeline. Assignee changes are read from Jira's changelog at display time. Per-project enable and disable settings are saved as project properties.</p>
-            <h3>Can I search whether someone was assigned?</h3><p>Yes. Type a name in the panel search bar and the assignee timeline filters in real time.</p>
-            <h3>Can I disable it for a project?</h3><p>Yes. Project administrators can enable or disable Assignee History per project in Project Settings.</p>
-            <h3>Does Assignee History work for Jira Data Center?</h3><p>No. Assignee History is for Jira Cloud.</p></section>
+            <section id="faq" class="doc-section">
+                <h2>Frequently asked questions</h2>
+                <h3>Why don't I see the panel?</h3><p>The panel is off until a space admin turns on <strong>Show Assignee History</strong> in the space settings. If the panel says that there is no active license, ask a Jira admin to check it.</p>
+                <h3>Does it show changes made before the app was installed?</h3><p>Yes. The app reads the history that Jira already has.</p>
+                <h3>Does Assignee History store issue data?</h3><p>No. Assignee changes are read from Jira each time. The app only saves its settings, in Jira.</p>
+                <h3>Can I search whether someone was assigned?</h3><p>Yes. Type a name in <strong>Search people</strong> and the list filters as you type.</p>
+                <h3>Does it track or rank people?</h3><p>The report is about work items and never ranks people. Time per person shows how long each person had one work item. It is off by default, and a Jira admin has to allow it first.</p>
+                <h3>Who can change the settings?</h3><p>Space admins change the settings of their space. Only Jira admins can allow time per person for the site.</p>
+                <h3>Does Assignee History work for Jira Data Center?</h3><p>No. Assignee History is for Jira Cloud.</p>
+            </section>
             <section id="support" class="doc-section" style="background: #E6EFFC; padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">
                 <h2>Need Help?</h2>
                 <p style="margin-bottom: 1.5rem;">Encountering issues, have a question, or want to request a feature? Reach out to our support team and we'll be happy to assist you.</p>

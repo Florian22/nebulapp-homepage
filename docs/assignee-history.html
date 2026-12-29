@@ -200,7 +200,7 @@
                 <h3>Quick Start</h3>
                 <ol>
                     <li>Open the space settings, then <strong>Assignee History Settings</strong>.</li>
-                    <li>Turn on <strong>Show Assignee History</strong>. It is off until a space admin turns it on.</li>
+                    <li>Turn on <strong>Show Assignee History</strong>. It is off by default. A Jira admin can also turn it on in several spaces at once from the <a href="#feature-site-settings">site settings</a>.</li>
                     <li>Open any work item in that space, then the <strong>Assignee History</strong> panel.</li>
                     <li>Turn on the <a href="#feature-report">assignee report</a> or <a href="#feature-time-per-person">time per person</a> if you need them.</li>
                 </ol>
@@ -318,16 +318,18 @@
                 </tbody></table></div>
 
                 <h3 id="feature-site-settings">7. Site Settings for Jira Admins</h3>
-                <p>Jira admins decide whether time per person can be used on the site. In the Jira settings, open <strong>Apps</strong>, then <strong>Assignee History</strong>.</p>
+                <p>Jira admins choose which spaces show the panel, and whether time per person can be used on the site. In the Jira settings, open <strong>Apps</strong>, then <strong>Assignee History</strong>.</p>
                 <figure>
-                    <img src="../assets/assignee-history-site-settings.png" alt="Assignee History site settings with Allow time per person turned on and a searchable list of spaces" width="1760" height="1240" loading="lazy" decoding="async">
-                    <figcaption>Allow time per person, then choose the spaces that show it.</figcaption>
+                    <img src="../assets/assignee-history-site-settings.png" alt="Assignee History site settings with Allow time per person turned on, and a list of spaces with two selected and switches for the panel and time per person" width="1760" height="1412" loading="lazy" decoding="async">
+                    <figcaption>Turn the panel on or off in one space, or select several.</figcaption>
                 </figure>
                 <ul>
-                    <li>Once <strong>Allow time per person</strong> is on, you can search the spaces and turn it on for each one.</li>
-                    <li>If you turn it off, time per person is hidden everywhere. Each space keeps its choice for later.</li>
-                    <li>A space where the panel is off says <strong>Assignee History is off in this space</strong>.</li>
+                    <li><strong>One space:</strong> use the switch in the <strong>Assignee History</strong> column. You can search for the space first.</li>
+                    <li><strong>Several spaces:</strong> select them, then <strong>Turn on</strong> or <strong>Turn off</strong>. The checkbox at the top selects every space on the page, up to 25. Turning off asks you to confirm first.</li>
+                    <li><strong>If some spaces cannot be changed,</strong> the others still are. The page names the ones that failed and keeps them selected, so you can try again.</li>
+                    <li><strong>Time per person:</strong> once <strong>Allow time per person</strong> is on, a second column turns it on for each space. If you stop allowing it, it is hidden everywhere, and each space keeps its choice for later.</li>
                 </ul>
+                <p>Turning the panel off does not lose any history. Space admins can still change the panel in their own space. New spaces start with the panel off.</p>
 
                 <h3 id="feature-dark-mode">8. Dark Mode</h3>
                 <p>The panel, the report, and the settings follow your Jira theme.</p>
@@ -345,7 +347,7 @@
                     <li><a href="#feature-time-per-person">Time per person</a>, in calendar time or <a href="#feature-working-time">working time</a>. Off by default.</li>
                     <li><a href="#feature-export">Copy and CSV download</a>.</li>
                     <li><a href="#feature-report">Assignee report</a> for a space. Off by default.</li>
-                    <li><a href="#feature-site-settings">Site settings</a> for Jira admins.</li>
+                    <li><a href="#feature-site-settings">Site settings</a> for Jira admins, to turn the panel on or off in several spaces at once.</li>
                     <li>If the history cannot be loaded, the panel says so and has a <strong>Try again</strong> button.</li>
                 </ul>
                 <p>No new permissions. Spaces that already show the panel keep it, and the new options stay off until an admin turns them on.</p>
@@ -406,7 +408,7 @@
                     <li>Go to <strong>Apps &gt; Find new apps</strong>.</li>
                     <li>Search for "Assignee History".</li>
                     <li>Click <strong>Try it free</strong>. Accept the required scopes.</li>
-                    <li>Turn on the panel in each space that needs it, as explained in <a href="#feature-space-settings">Space Settings</a>.</li>
+                    <li>Turn on the panel in each space that needs it, from the <a href="#feature-space-settings">space settings</a>, or in several spaces at once from the <a href="#feature-site-settings">site settings</a>.</li>
                 </ol>
             </section>
 
@@ -417,12 +419,12 @@
 
             <section id="faq" class="doc-section">
                 <h2>Frequently asked questions</h2>
-                <h3>Why don't I see the panel?</h3><p>The panel is off until a space admin turns on <strong>Show Assignee History</strong> in the space settings. If the panel says that there is no active license, ask a Jira admin to check it.</p>
+                <h3>Why don't I see the panel?</h3><p>The panel is off by default. A space admin turns on <strong>Show Assignee History</strong> in the space settings, or a Jira admin turns it on for the space in the site settings. If the panel says that there is no active license, ask a Jira admin to check it.</p>
                 <h3>Does it show changes made before the app was installed?</h3><p>Yes. The app reads the history that Jira already has.</p>
                 <h3>Does Assignee History store issue data?</h3><p>No. Assignee changes are read from Jira each time. The app only saves its settings, in Jira.</p>
                 <h3>Can I search whether someone was assigned?</h3><p>Yes. Type a name in <strong>Search people</strong> and the list filters as you type.</p>
                 <h3>Does it track or rank people?</h3><p>The report is about work items and never ranks people. Time per person shows how long each person had one work item. It is off by default, and a Jira admin has to allow it first.</p>
-                <h3>Who can change the settings?</h3><p>Space admins change the settings of their space. Only Jira admins can allow time per person for the site.</p>
+                <h3>Who can change the settings?</h3><p>Space admins change the settings of their space. Jira admins can turn the panel on or off in any space from the site settings, and only they can allow time per person for the site.</p>
                 <h3>Does Assignee History work for Jira Data Center?</h3><p>No. Assignee History is for Jira Cloud.</p>
             </section>
             <section id="support" class="doc-section" style="background: #E6EFFC; padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">

@@ -116,10 +116,12 @@ header {
 }
 .app-card p { color: var(--text-light); margin-bottom: 1.5rem; flex-grow: 1; }
 .app-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+/* The tag beside the name of an app: always on one line, the name wraps instead */
+.badge { flex-shrink: 0; margin-left: 12px; white-space: nowrap; background: #DFE1E6; padding: 2px 6px; border-radius: 3px; font-size: 0.75rem; font-weight: 600; }
 
 /* An app that is announced but not released yet */
 .app-card-soon { border: 1px dashed #8590A2; }
-.badge-soon { flex-shrink: 0; background: #E9F2FE; color: #0747A6; padding: 2px 6px; border-radius: 3px; font-size: 0.75rem; font-weight: 600; }
+.badge-soon { background: #E9F2FE; color: #0747A6; }
 .doc-tag.doc-tag-soon { background: #E9F2FE; color: #0747A6; }
 
 /* --- DOCS & LEGAL LAYOUT --- */

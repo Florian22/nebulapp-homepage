@@ -247,8 +247,8 @@
                 <div class="table-wrap"><table class="doc-table"><thead><tr><th scope="col">Action</th><th scope="col">Everyone</th><th scope="col">Board admin</th><th scope="col">Space admin</th><th scope="col">Jira admin</th></tr></thead><tbody>
                 <tr><th scope="row">Find boards, see official ones and tags</th><td>Boards they can open</td><td>Boards they can open</td><td>Boards they can open</td><td>Also private boards, without their name</td></tr>
                 <tr><th scope="row">See health and history</th><td>No</td><td>Their boards</td><td>Their spaces</td><td>Whole site</td></tr>
-                <tr><th scope="row">Edit tags</th><td>No</td><td>Their boards</td><td>Their spaces</td><td>Whole site</td></tr>
-                <tr><th scope="row">Mark as official, review, delete</th><td>No</td><td>No</td><td>Their spaces</td><td>Whole site</td></tr>
+                <tr><th scope="row">Edit tags, delete boards</th><td>No</td><td>Their boards</td><td>Their spaces</td><td>Whole site</td></tr>
+                <tr><th scope="row">Mark as official, review</th><td>No</td><td>No</td><td>Their spaces</td><td>Whole site</td></tr>
                 <tr><th scope="row">Open Governance</th><td>No</td><td>No</td><td>Their spaces</td><td>Whole site</td></tr>
                 <tr><th scope="row">Change the settings</th><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
                 </tbody></table></div>
@@ -345,6 +345,7 @@
                     <figcaption>Nothing is deleted before you type DELETE.</figcaption>
                 </figure>
                 <ul>
+                    <li><strong>Who can delete.</strong> Board admins can delete their own boards, space admins the boards of their spaces, and Jira admins the boards of the whole site.</li>
                     <li><strong>Work items and filters stay in Jira.</strong> Only the board is deleted.</li>
                     <li><strong>It cannot be undone.</strong> Type <strong>DELETE</strong> to confirm.</li>
                     <li>A scrum board with an active or future sprint is not deleted. Complete or delete the sprint first.</li>

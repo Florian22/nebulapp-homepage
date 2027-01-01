@@ -57,7 +57,12 @@
             },
             "sameAs": [
                 "https://www.linkedin.com/company/nebulapp"
-            ]
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "url": "https://nebulapp.atlassian.net/servicedesk/customer/portal/1"
+            }
         },
         {
             "@type": "WebPage",
@@ -86,12 +91,6 @@
                 {
                     "@type": "ListItem",
                     "position": 2,
-                    "name": "Legal",
-                    "item": "https://nebulapp.ca/legal/privacy.html"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
                     "name": "EULA",
                     "item": "https://nebulapp.ca/legal/eula.html"
                 }
@@ -110,10 +109,10 @@
                     <img src="../assets/nebulapp-logo-with-name.svg" alt="NebulApp" width="153" height="34">
                 </a>
             </div>
-            <button class="menu-toggle" aria-label="Open Menu">
+            <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false" aria-controls="primary-navigation">
                 <span class="bar"></span><span class="bar"></span><span class="bar"></span>
             </button>
-            <nav aria-label="Primary">
+            <nav aria-label="Primary" id="primary-navigation">
                 <ul class="nav-links">
                     <li><a href="../index.html" class="active" aria-current="page">Home</a></li>
                     <!-- Uses JS to center align -->
@@ -128,7 +127,7 @@
         <!-- SIDEBAR -->
         <aside class="doc-sidebar">
             <a href="../index.html" class="back-link">← Back to Home</a>
-            <h3>Legal Documents</h3>
+            <p class="sidebar-title">Legal Documents</p>
             <ul>
                 <li><a href="privacy.html">Privacy Policy</a></li>
                 <!-- Active Link Style -->
@@ -208,7 +207,7 @@
                 <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 NebulApp. All rights reserved.</p>
+            <p>&copy; 2027 NebulApp. All rights reserved.</p>
         </div>
     </footer>
 

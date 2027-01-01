@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignee History for Jira | See Who Was Assigned and When</title>
-    <meta name="description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
+    <meta name="description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a space report. 10 languages.">
     <link rel="canonical" href="https://nebulapp.ca/docs/assignee-history.html">
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="NebulApp">
     <meta name="theme-color" content="#0052CC">
     <meta property="og:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta property="og:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
+    <meta property="og:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a space report. 10 languages.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/assignee-history.html">
     <meta property="og:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
@@ -22,7 +22,7 @@
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Assignee History for Jira | See Who Was Assigned and When">
-    <meta name="twitter:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.">
+    <meta name="twitter:description" content="See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a space report. 10 languages.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/assignee-history-panel.png">
     <meta name="twitter:image:alt" content="Assignee History panel on a Jira work item, showing each assignee change">
     <link rel="manifest" href="../site.webmanifest">
@@ -57,14 +57,19 @@
             },
             "sameAs": [
                 "https://www.linkedin.com/company/nebulapp"
-            ]
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "url": "https://nebulapp.atlassian.net/servicedesk/customer/portal/1"
+            }
         },
         {
             "@type": "WebPage",
             "@id": "https://nebulapp.ca/docs/assignee-history.html#webpage",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
             "name": "Assignee History for Jira | See Who Was Assigned and When",
-            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a space report. 10 languages.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://nebulapp.ca/#website"
@@ -72,7 +77,7 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
-            "dateModified": "2026-12-29"
+            "dateModified": "2027-01-01"
         },
         {
             "@type": "BreadcrumbList",
@@ -86,12 +91,6 @@
                 {
                     "@type": "ListItem",
                     "position": 2,
-                    "name": "Documentation",
-                    "item": "https://nebulapp.ca/#apps-section"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
                     "name": "Assignee History for Jira",
                     "item": "https://nebulapp.ca/docs/assignee-history.html"
                 }
@@ -103,7 +102,8 @@
             "applicationCategory": "BusinessApplication",
             "applicationSubCategory": "Jira issue history",
             "operatingSystem": "Jira Cloud",
-            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a report per space. In 10 languages.",
+            "softwareVersion": "7.3.0",
+            "description": "See every Jira assignee change: from whom, to whom, by whom, when, and in which status. Search, CSV export, time per person, and a space report. 10 languages.",
             "url": "https://nebulapp.ca/docs/assignee-history.html",
             "image": "https://nebulapp.ca/assets/assignee-history-panel.png",
             "screenshot": "https://nebulapp.ca/assets/assignee-history-panel.png",
@@ -147,8 +147,8 @@
                 <img src="../assets/nebulapp-logo-with-name.svg" alt="NebulApp" width="153" height="34">
             </a>
         </div>
-        <button class="menu-toggle"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
-        <nav aria-label="Primary">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false" aria-controls="primary-navigation"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        <nav aria-label="Primary" id="primary-navigation">
             <ul class="nav-links">
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="../index.html#apps-section">Apps</a></li>
@@ -161,13 +161,13 @@
     <div class="doc-container">
         <aside class="doc-sidebar">
             <a href="../index.html" class="back-link">← Back to Home</a>
-            <h3>Documentation</h3>
+            <p class="sidebar-title">Documentation</p>
             <ul>
                 <li><a href="assignee-history.html" style="font-weight: 700; color: var(--primary-color);">Assignee History</a></li>
                 <li><a href="advanced-filter-manager.html">Advanced Filter Manager</a></li>
                 <li><a href="advanced-board-manager.html">Advanced Board Manager</a></li>
             </ul>
-            <h3 style="margin-top: 1.5rem;">Contents</h3>
+            <p class="sidebar-title" style="margin-top: 1.5rem;">Contents</p>
             <ul>
                 <li><a href="#overview">Overview</a></li>
                 <li><a href="#who">Who should use it?</a></li>
@@ -199,7 +199,7 @@
             <div class="doc-header">
                 <div>
                     <h1>Assignee History for Jira Cloud</h1>
-                    <p class="lead">See every assignee change on a Jira work item: from whom, to whom, who made the change, when, and in which status.</p><p class="last-updated">Last updated: <time datetime="2026-12-29">29 December 2026</time></p>
+                    <p class="lead">See every assignee change on a Jira work item: from whom, to whom, who made the change, when, and in which status.</p><p class="last-updated">Last updated: <time datetime="2027-01-01">1 January 2027</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
@@ -474,7 +474,7 @@
                 <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 NebulApp. All rights reserved.</p>
+            <p>&copy; 2027 NebulApp. All rights reserved.</p>
         </div>
     </footer>
 

@@ -1,7 +1,9 @@
 {
   "name": "NebulApp",
   "short_name": "NebulApp",
-  "description": "Jira Cloud apps for filter management and assignee history.",
+  "description": "Jira Cloud apps for filter management, assignee history and official boards.",
+  "lang": "en",
+  "id": "/",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

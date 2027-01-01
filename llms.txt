@@ -1,12 +1,18 @@
 # NebulApp
 
-> NebulApp builds Jira Cloud apps on Atlassian Forge: Advanced Filter Manager for bulk saved-filter management and Assignee History for assignee timelines.
+> NebulApp builds Jira Cloud apps on Atlassian Forge: Advanced Filter Manager for bulk saved-filter management, Assignee History for assignee timelines, and Advanced Board Manager (coming soon) for official boards.
 
 ## Documentation
 
 - [Advanced Filter Manager for Jira](https://nebulapp.ca/docs/advanced-filter-manager.html): Search, tag, share, transfer, inspect, and bulk-manage saved Jira filters, including filters used on dashboards, duplicate filters, and filters with JQL problems.
 - [Assignee History for Jira](https://nebulapp.ca/docs/assignee-history.html): See every assignee change on a Jira work item (from, to, author, status, date), search and export it, measure time per person, and report the work items that changed hands most or have been unassigned longest. Available in 10 languages.
 - [Advanced Board Manager for Jira](https://nebulapp.ca/docs/advanced-board-manager.html): Coming soon, not on the Atlassian Marketplace yet. Mark the official boards of each Jira space, review the others, find boards with no active admin, a private filter or invalid JQL, and delete old boards safely.
+
+## Atlassian Marketplace
+
+- [Advanced Filter Manager for Jira](https://marketplace.atlassian.com/apps/3338843517/advanced-filter-manager-for-jira): Install or try the app. Free for Jira Cloud sites with up to 10 users; pricing for larger sites is on the listing.
+- [Assignee History](https://marketplace.atlassian.com/apps/1233761/assignee-history): Install or try the app. Pricing and trial terms are on the listing.
+- Advanced Board Manager is not on the Atlassian Marketplace yet.
 
 ## Trust
 

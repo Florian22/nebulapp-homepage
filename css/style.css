@@ -133,7 +133,7 @@ header {
     position: sticky; top: 100px; height: fit-content;
     border-right: 1px solid var(--border-color); padding-right: 1.5rem;
 }
-.doc-sidebar h3 { font-size: 0.9rem; text-transform: uppercase; color: var(--text-light); margin-bottom: 1rem; }
+.doc-sidebar h3, .doc-sidebar .sidebar-title { font-size: 0.9rem; text-transform: uppercase; color: var(--text-light); margin-bottom: 1rem; }
 .doc-sidebar li { margin-bottom: 0.5rem; }
 .doc-sidebar a:hover { color: var(--primary-color); }
 .doc-content { flex: 1; min-width: 0; }

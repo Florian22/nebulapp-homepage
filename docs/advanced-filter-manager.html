@@ -4,26 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Advanced Filter Manager for Jira | Bulk Filter Management</title>
-    <meta name="description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.">
+    <meta name="description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, and find dashboard, duplicate and problem filters.">
     <link rel="canonical" href="https://nebulapp.ca/docs/advanced-filter-manager.html">
-    <meta property="og:title" content="Advanced Filter Manager for Jira Cloud | Documentation">
-    <meta property="og:description" content="Inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, find JQL problems, and group duplicate filters across Jira Cloud. Available in 10 languages.">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://nebulapp.ca/docs/advanced-filter-manager.html">
-    <meta property="og:image" content="https://nebulapp.ca/assets/advanced-filter-logo.png">
-    <meta property="og:site_name" content="NebulApp">
-    <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Advanced Filter Manager for Jira Cloud | Documentation">
-    <meta name="twitter:description" content="Inspect filter details, find filters used by dashboards, bulk-edit owners and permissions, tag and search Jira filters, find JQL problems, and group duplicate filters across Jira Cloud. Available in 10 languages.">
-    <meta name="twitter:image" content="https://nebulapp.ca/assets/advanced-filter-logo.png">
-    <!-- Note: CSS path uses ../ -->
 
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="NebulApp">
     <meta name="theme-color" content="#0052CC">
     <meta property="og:title" content="Advanced Filter Manager for Jira | Bulk Filter Management">
-    <meta property="og:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.">
+    <meta property="og:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, and find dashboard, duplicate and problem filters.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://nebulapp.ca/docs/advanced-filter-manager.html">
     <meta property="og:image" content="https://nebulapp.ca/assets/from-dashboards-3-7-0.png">
@@ -34,7 +22,7 @@
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Advanced Filter Manager for Jira | Bulk Filter Management">
-    <meta name="twitter:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.">
+    <meta name="twitter:description" content="Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, and find dashboard, duplicate and problem filters.">
     <meta name="twitter:image" content="https://nebulapp.ca/assets/from-dashboards-3-7-0.png">
     <meta name="twitter:image:alt" content="Advanced Filter Manager showing deduplicated filters detected from selected Jira dashboards">
     <link rel="manifest" href="../site.webmanifest">
@@ -69,14 +57,19 @@
             },
             "sameAs": [
                 "https://www.linkedin.com/company/nebulapp"
-            ]
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "url": "https://nebulapp.atlassian.net/servicedesk/customer/portal/1"
+            }
         },
         {
             "@type": "WebPage",
             "@id": "https://nebulapp.ca/docs/advanced-filter-manager.html#webpage",
             "url": "https://nebulapp.ca/docs/advanced-filter-manager.html",
             "name": "Advanced Filter Manager for Jira | Bulk Filter Management",
-            "description": "Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.",
+            "description": "Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, and find dashboard, duplicate and problem filters.",
             "inLanguage": "en",
             "isPartOf": {
                 "@id": "https://nebulapp.ca/#website"
@@ -84,7 +77,7 @@
             "publisher": {
                 "@id": "https://nebulapp.ca/#organization"
             },
-            "dateModified": "2026-12-28"
+            "dateModified": "2027-01-01"
         },
         {
             "@type": "BreadcrumbList",
@@ -98,12 +91,6 @@
                 {
                     "@type": "ListItem",
                     "position": 2,
-                    "name": "Documentation",
-                    "item": "https://nebulapp.ca/#apps-section"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
                     "name": "Advanced Filter Manager for Jira",
                     "item": "https://nebulapp.ca/docs/advanced-filter-manager.html"
                 }
@@ -115,7 +102,8 @@
             "applicationCategory": "BusinessApplication",
             "applicationSubCategory": "Jira filter management",
             "operatingSystem": "Jira Cloud",
-            "description": "Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.",
+            "softwareVersion": "3.7.0",
+            "description": "Manage saved Jira filters in bulk: search, tag, share, transfer ownership, inspect JQL and permissions, and find dashboard, duplicate and problem filters.",
             "url": "https://nebulapp.ca/docs/advanced-filter-manager.html",
             "image": "https://nebulapp.ca/assets/from-dashboards-3-7-0.png",
             "screenshot": "https://nebulapp.ca/assets/from-dashboards-3-7-0.png",
@@ -160,8 +148,8 @@
                 <img src="../assets/nebulapp-logo-with-name.svg" alt="NebulApp" width="153" height="34">
             </a>
         </div>
-        <button class="menu-toggle" aria-label="Open Menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
-        <nav aria-label="Primary">
+        <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false" aria-controls="primary-navigation"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        <nav aria-label="Primary" id="primary-navigation">
             <ul class="nav-links">
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="../index.html#apps-section">Apps</a></li>
@@ -174,13 +162,13 @@
     <div class="doc-container">
         <aside class="doc-sidebar">
             <a href="../index.html" class="back-link">← Back to Home</a>
-            <h3>Documentation</h3>
+            <p class="sidebar-title">Documentation</p>
             <ul>
                 <li><a href="assignee-history.html">Assignee History</a></li>
                 <li><a href="advanced-filter-manager.html" style="font-weight: 700; color: var(--primary-color);">Advanced Filter Manager</a></li>
                 <li><a href="advanced-board-manager.html">Advanced Board Manager</a></li>
             </ul>
-            <h3 style="margin-top: 1.5rem;">Contents</h3>
+            <p class="sidebar-title" style="margin-top: 1.5rem;">Contents</p>
             <ul>
                 <li><a href="#overview">Overview</a></li>
                 <li>
@@ -214,7 +202,7 @@
             <div class="doc-header">
                 <div>
                     <h1>Advanced Filter Manager for Jira Cloud</h1>
-                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.</p><p class="last-updated">Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+                    <p class="lead">Bulk-manage saved Jira filters: search, tag, share, transfer ownership, inspect permissions, find filters used on dashboards, find JQL problems, and group duplicate filters.</p><p class="last-updated">Last updated: <time datetime="2027-01-01">1 January 2027</time></p>
                 </div>
                 <span class="doc-tag">Run on Forge</span>
             </div>
@@ -669,7 +657,7 @@
                 <a href="https://nebulapp.atlassian.net/servicedesk/customer/portal/1" target="_blank" rel="noopener noreferrer">Support</a>
                 <a href="https://www.linkedin.com/company/nebulapp" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-            <p>&copy; 2026 NebulApp. All rights reserved.</p>
+            <p>&copy; 2027 NebulApp. All rights reserved.</p>
         </div>
     </footer>
 
